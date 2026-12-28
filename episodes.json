@@ -11,8 +11,9 @@
    "number": 2,
    "topic": "Dave falls through the Earth",
    "title": "He fell through the whole Earth. Poor Dave. 🕳️",
-   "status": "extra, handled in its own chat",
-   "note": "EXTRA episode on top of the daily one, by the owner's wish (29 Dec). It does not block the daily run: still make today's daily episode as number 3. Not on YouTube yet; its own chat follows it up."
+   "status": "published",
+   "note": "Extra episode, uploaded by the owner by hand on 29 Dec.",
+   "video_id": "DOEHTwx95Vw"
   }
  ],
  "used_gags": [
@@ -28,8 +29,32 @@
   "all the oxygen disappears for five seconds",
   "Dave shrinks to ant size",
   "the Sun goes out",
-  "friction disappears",
   "it never stops raining",
   "every insect vanishes"
- ]
+ ],
+ "next_episode": {
+  "number": 3,
+  "topic": "friction disappears",
+  "title": "The world has no friction. Poor Dave. 🧦",
+  "use": "Plan for the next daily episode. Follow it unless a viewer comment with many likes fits better. Remove this block once the episode is made.",
+  "story": [
+   "Hook: breakfast. The clock ticks and all friction is gone. The pancake slides off Dave's plate, then the plate, then Dave.",
+   "Early clue: in the first scene the cat is dragging a red fire extinguisher past the table. Nobody asks why.",
+   "Dave tries to walk. His feet run, he stays in the same place: walking is pushing the ground back, and there is nothing to push on.",
+   "Screws turn out by themselves, knots open: chair, table and shelf fall apart one after another.",
+   "Threads hold together only by friction: his pajamas unravel into one long string. He is left in heart underpants.",
+   "He slides out of the door and down the hill. No brakes for him, the cars or the cow.",
+   "The neighbor glides past in his armchair, slowly spinning: 'Dave! Was this you?!' Dave: 'I was having breakfast!'",
+   "Everything ends up sliding to and fro in the lowest valley of the town, Dave in the middle.",
+   "The one way to move: throw something. He throws a slipper and drifts the other way, very slowly. He has one slipper left.",
+   "Payoff: the cat flies past, steering with the fire extinguisher like a rocket."
+  ],
+  "science": [
+   "Walking needs friction with the ground",
+   "Bolts: about 90% of tightening torque goes into friction (scienceinsights.org); without it they loosen",
+   "Fabric and knots hold by friction between fibres",
+   "Recoil still works without friction (momentum)"
+  ],
+  "to_check": "Find a second source for every claim before writing the voice text."
+ }
 }
