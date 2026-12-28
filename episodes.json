@@ -6,11 +6,19 @@
    "title": "Earth stopped spinning. Poor Dave. 🌍",
    "status": "published",
    "video_id": "xEUXiDDRzD0"
+  },
+  {
+   "number": 2,
+   "topic": "Dave falls through the Earth",
+   "title": "He fell through the whole Earth. Poor Dave. 🕳️",
+   "status": "waiting for approval"
   }
  ],
  "used_gags": [
   "cat went to the North Pole a day early, BRB sign",
-  "neighbor flying in his armchair"
+  "neighbor flying in his armchair",
+  "cat dug a CAT DOOR through the Earth as a shortcut to the beach",
+  "'I lost weight!' at the weightless centre"
  ],
  "ideas": [
   "the Moon disappears",
@@ -21,7 +29,6 @@
   "the Sun goes out",
   "friction disappears",
   "it never stops raining",
-  "every insect vanishes",
-  "Dave digs through the Earth"
+  "every insect vanishes"
  ]
 }
