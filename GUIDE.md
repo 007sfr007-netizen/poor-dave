@@ -3,14 +3,27 @@
 YouTube Shorts series (channel "Poor Dave", @DaveHasBadLuck). Something impossible happens to Dave. The science is right, his luck is terrible. English on the channel, plus a Turkish version so the owner can review it.
 
 ## Every episode
-- 35-50 s, vertical 1080x1920, 9-13 short scenes, new picture every 2-5 s. Dave's trouble shows in the first 3 s.
+- Vertical 1080x1920, 22-32 s (see New style). Dave's trouble shows in the first second or two.
 - One question that has a real answer. Check every number against two sources (web search) before writing. Round honestly, say "about" when it is.
 - It HAPPENS to Dave; it is not a lecture. Simple spoken English, sentences under 15 words, numbers written as words in the voice text.
 - Running gags, varied each time: the neighbor in his armchair blames Dave ("Was this you?!"); the cat is always one step ahead and always fine (plant a clue early, pay it off near the end).
-- Last scene: endcard(), "Poor Dave." plus an invitation to pick what happens next.
+- Last scene: the joke lands, the narrator says "Poor Dave." and the label POOR DAVE pops up. The invitation to pick the next disaster goes into the description and the first comment, not into the video.
 - Cartoon harm only: no blood, no death, no real people, brands, politics or tragedies. General audience, not made for kids.
 - Each episode needs its own story, places, new drawings and jokes. Do not reuse an old plot or copy other channels. Near-identical videos can cost the channel its monetization.
 - Turkish lines are natural Turkish, not word for word; metric units there. On-screen text must follow s.lang.
+
+## New style (from 30 Dec 2026, asked for by the owner: better picture, better content)
+The first videos (ep001-003, m001-002) are the OLD look: do not copy it. Half of the viewers swiped away in the first seconds, and nothing moved in the first 2.5 s.
+Import `from stil2 import *` (kit/stil2.py). Models to follow: `episodes/ep004.py` (Dave) and `megerse/m003.py` (own characters and rooms).
+- Hook: the most surprising thing is SEEN and SAID in the first second. No greeting, no "did you know", no introduction. The first frame must already be a strong picture (big face or big object).
+- 22-32 s in all. 7-8 scenes, a new shot (cut, zoom, new angle) every 1-2 s: use `cam(p,x,y,zoom,rot,shake,t)` and split a scene at a spoken word with `w(s,'word')`.
+- Full pictures: gradient skies, walls, light, foreground and background, texture. No empty coloured background. shape() shades; add a shadow or glow. Alternate wide shots and close-ups of faces.
+- Faces act: f= smile talk sok bagir sik kotu uz ne; look=(x,y); wet=drops. One clear visual joke per scene, one running joke that pays off at the end.
+- Last line lands the joke in under 4 s and leads back to the start, so that the Short loops.
+- Labels with yazi(), bubbles with balon(). Never repeat the spoken caption as a label. Captions sit at y 340-450; labels y 540-760; nothing covers a face.
+- Check with `python3 kit/kareler.py <script> <lang> /tmp/out` and LOOK at every sheet. Fix, repeat. Then render, then `bash kit/kucult.sh <video>`.
+- New places and props for every episode. The bar: would a stranger stop scrolling at the first frame?
+Dave's pieces in stil2: dave(wear='pajama|shorts|coat', tint, shades) kedi komsu gezegen uzay buz-like props in ep004.
 
 ## Tools
 `bash kit/setup.sh` once per machine, then write `episodes/epNNN.py` (short model: `examples/smoke.py`; a full episode's drawings: `examples/ep001_drawing.py`, sound: `examples/ep001_sound.py`).

@@ -28,6 +28,17 @@
     "https://m.phys.org/news/2018-04-dont-fall.html"
    ],
    "video_id": "5tMb74qdWtE"
+  },
+  {
+   "number": 4,
+   "topic": "the Sun vanishes",
+   "title": "The Sun just vanished. Poor Dave. ☀️",
+   "title_tr": "Güneş yok oldu. Zavallı Dave.",
+   "status": "ready, not uploaded (first episode in the new style; upload it on 30 Dec for 19:00)",
+   "sources": [
+    "https://www.livescience.com/planet-earth/what-would-happen-to-earth-if-the-sun-suddenly-vanished",
+    "https://www.popsci.com/science/article/2013-07/if-sun-went-out-how-long-could-life-earth-survive/"
+   ]
   }
  ],
  "used_gags": [
@@ -38,7 +49,11 @@
   "cat drags a fire extinguisher past breakfast, then flies on it like a rocket",
   "pajamas unravel, heart underpants",
   "'I was having breakfast!'",
-  "Dave's own thrown slipper comes back and hits him"
+  "Dave's own thrown slipper comes back and hits him",
+  "cat walks past with a suitcase and a winter hat before the dark",
+  "only eyes blink in the dark: 'Who turned that off?!'",
+  "neighbor slides in frozen in an ice block",
+  "hot spring sign FULL, cat inside"
  ],
  "ideas": [
   "the Moon disappears",
@@ -46,8 +61,10 @@
   "Dave never sleeps again",
   "all the oxygen disappears for five seconds",
   "Dave shrinks to ant size",
-  "the Sun goes out",
   "it never stops raining",
   "every insect vanishes"
+ ],
+ "learned": [
+  "29 Dec: ep002 kept 58% (Dave falls into the hole within 3 s), ep001 47%; average view 29-31 of 46 s. Fast trouble works; shorter is better."
  ]
 }
