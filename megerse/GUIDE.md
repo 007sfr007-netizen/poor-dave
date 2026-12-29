@@ -22,8 +22,8 @@ Yazılar y 330-450; çizim ve etiketler y 520-1700, x 60-1020. Yüzün ve yazın
 Buffer'ın ücretsiz planı artık YouTube'a otomatik yayın yapmıyor; denemeye gerek yok. Video, sahibinin Chrome'undan (Claude in Chrome) YouTube Studio'da PLANLANIR:
 1. Dosya 10 MB altında olsun (`bash kit/kucult.sh`), /mnt/user-data/outputs içine kopyala.
 2. list_connected_browsers boşsa yükleme yapılamaz: videoları başlık ve açıklamasıyla sahibine gönder.
-3. youtube.com/account > sağ üstteki profil > Hesap değiştir > Meğerse (sefer123akkaya@gmail.com). Menü ilk tıklamada açılmazsa sayfa yüklenince tekrar tıkla.
+3. youtube.com/account > sağ üstteki profil > Hesap değiştir > Meğerse. Menü ilk tıklamada açılmazsa sayfa yüklenince tekrar tıkla.
 4. https://studio.youtube.com/channel/UC_xq7oWPcrDRXFqyB6x3E_A/videos/short?d=ud > gizli dosya girişine file_upload. Sol üstte Meğerse yazdığını kontrol et.
 5. Başlık, açıklama, "Hayır, çocuklara özel değil", İleri x3, Planlayın, tarih ve saat, Planla. "Video planlandı" yazısını ve Shorts listesinde "Planlandı"yı gör. Aynı videoyu iki kez yükleme: önce listeye bak.
-6. Hesabı Poor Dave'e (007sfr007@gmail.com) geri al, sekmeyi kapat.
+6. Hesabı Poor Dave'e geri al, sekmeyi kapat.
 Şifre, doğrulama ya da CAPTCHA çıkarsa dur ve sahibine söyle.
