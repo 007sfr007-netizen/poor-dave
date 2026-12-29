@@ -9,7 +9,7 @@ def big(c,s,y,size,col=INK,a=1,x=W/2,sc=1,rot=0,out=True):
     if out: c.set_source_rgba(1,1,1,a); c.set_line_width(size*.2); c.set_line_join(cairo.LINE_JOIN_ROUND); c.stroke_preserve()
     c.set_source_rgba(*col,a); c.fill(); c.restore()
 class at:
-    def __init__(s,p,x,y,sc=1,rot=0): s.p,s.v=p,(x,y,sc,rot)
+    def __init__(s,p,x,y,sc=1,rot=0): s.p,s.v=p,(x,y,sc if abs(sc)>.001 else .001,rot)
     def __enter__(s): c=s.p.c; c.save(); c.translate(*s.v[:2]); c.rotate(s.v[3]); c.scale(s.v[2],s.v[2])
     def __exit__(s,*a): s.p.c.restore()
 def person(p,face,t=0,hands=((-60,215),(60,215)),feet=((-32,335),(32,335)),body=PJ,skin=YEL,who='dave',wear=1):
