@@ -27,3 +27,8 @@ Buffer'ın ücretsiz planı artık YouTube'a otomatik yayın yapmıyor; denemeye
 5. Başlık, açıklama, "Hayır, çocuklara özel değil", İleri x3, Planlayın, tarih ve saat, Planla. "Video planlandı" yazısını ve Shorts listesinde "Planlandı"yı gör. Aynı videoyu iki kez yükleme: önce listeye bak.
 6. Hesabı Poor Dave'e geri al, sekmeyi kapat.
 Şifre, doğrulama ya da CAPTCHA çıkarsa dur ve sahibine söyle.
+
+### Yedek yol: Metricool (30 Aralık 2026'da bağlandı)
+Ücretsiz planda ayda 20 yayın (her ayın 1'inde yenilenir). Chrome kapalıysa bununla planla; Chrome açıksa hakkı harcama. Önce getBrandSettings: youtubeData UC_xq7oWPcrDRXFqyB6x3E_A olmalı (blogId 9419308).
+createScheduledPost: media = raw.githubusercontent adresi (önce push et, 200 döndüğünü gör), providers youtube, youtubeData type short, privacy public, category EDUCATION, madeForKids false, autoPublish true, saat dilimi Europe/Istanbul. Sonuç belirsizse tekrar denemeden önce getScheduledPosts'a bak. Aynı videoyu iki yoldan birden planlama.
+Her Metricool yayınını videolar.json'da "yol": "metricool" diye yaz; ay içindeki sayıyı oradan say.
