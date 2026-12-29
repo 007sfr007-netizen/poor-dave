@@ -14,13 +14,30 @@
    "status": "published",
    "note": "Extra episode, uploaded by the owner by hand on 29 Dec.",
    "video_id": "DOEHTwx95Vw"
+  },
+  {
+   "number": 3,
+   "topic": "friction disappears",
+   "title": "The world has no friction. Poor Dave. 🧦",
+   "title_tr": "Dünyada sürtünme yok. Zavallı Dave.",
+   "status": "scheduled",
+   "publish_at": "2026-12-29T19:00:00+03:00",
+   "sources": [
+    "https://scienceinsights.org/what-would-happen-without-friction-on-earth/",
+    "https://byjus.com/question-answer/how-would-the-absence-of-friction-change-the-world-around-us",
+    "https://m.phys.org/news/2018-04-dont-fall.html"
+   ]
   }
  ],
  "used_gags": [
   "cat went to the North Pole a day early, BRB sign",
   "neighbor flying in his armchair",
   "cat dug a CAT DOOR through the Earth as a shortcut to the beach",
-  "'I lost weight!' at the weightless centre"
+  "'I lost weight!' at the weightless centre",
+  "cat drags a fire extinguisher past breakfast, then flies on it like a rocket",
+  "pajamas unravel, heart underpants",
+  "'I was having breakfast!'",
+  "Dave's own thrown slipper comes back and hits him"
  ],
  "ideas": [
   "the Moon disappears",
@@ -31,30 +48,5 @@
   "the Sun goes out",
   "it never stops raining",
   "every insect vanishes"
- ],
- "next_episode": {
-  "number": 3,
-  "topic": "friction disappears",
-  "title": "The world has no friction. Poor Dave. 🧦",
-  "use": "Plan for the next daily episode. Follow it unless a viewer comment with many likes fits better. Remove this block once the episode is made.",
-  "story": [
-   "Hook: breakfast. The clock ticks and all friction is gone. The pancake slides off Dave's plate, then the plate, then Dave.",
-   "Early clue: in the first scene the cat is dragging a red fire extinguisher past the table. Nobody asks why.",
-   "Dave tries to walk. His feet run, he stays in the same place: walking is pushing the ground back, and there is nothing to push on.",
-   "Screws turn out by themselves, knots open: chair, table and shelf fall apart one after another.",
-   "Threads hold together only by friction: his pajamas unravel into one long string. He is left in heart underpants.",
-   "He slides out of the door and down the hill. No brakes for him, the cars or the cow.",
-   "The neighbor glides past in his armchair, slowly spinning: 'Dave! Was this you?!' Dave: 'I was having breakfast!'",
-   "Everything ends up sliding to and fro in the lowest valley of the town, Dave in the middle.",
-   "The one way to move: throw something. He throws a slipper and drifts the other way, very slowly. He has one slipper left.",
-   "Payoff: the cat flies past, steering with the fire extinguisher like a rocket."
-  ],
-  "science": [
-   "Walking needs friction with the ground",
-   "Bolts: about 90% of tightening torque goes into friction (scienceinsights.org); without it they loosen",
-   "Fabric and knots hold by friction between fibres",
-   "Recoil still works without friction (momentum)"
-  ],
-  "to_check": "Find a second source for every claim before writing the voice text."
- }
+ ]
 }

@@ -12,12 +12,19 @@ class at:
     def __init__(s,p,x,y,sc=1,rot=0): s.p,s.v=p,(x,y,sc,rot)
     def __enter__(s): c=s.p.c; c.save(); c.translate(*s.v[:2]); c.rotate(s.v[3]); c.scale(s.v[2],s.v[2])
     def __exit__(s,*a): s.p.c.restore()
-def person(p,face,t=0,hands=((-60,215),(60,215)),feet=((-32,335),(32,335)),body=PJ,skin=YEL,who='dave'):
-    """head centre at 0,0; ~340 tall"""
+def person(p,face,t=0,hands=((-60,215),(60,215)),feet=((-32,335),(32,335)),body=PJ,skin=YEL,who='dave',wear=1):
+    """head centre at 0,0; ~340 tall. wear<1: that part of the pajamas is left (from the top), heart underpants below"""
     for s,f in zip((-1,1),feet): p.line([(s*16,195),((s*20+f[0])/2+s*8,(195+f[1])/2),f],11); p.seg(f,(f[0]+s*20,f[1]+2),11)
-    p.line([(-26,72),(-38,140),(-34,205),(34,205),(38,140),(26,72)],9,close=True,fill=body,j=1.5)
-    if who=='dave':
-        for y in(115,155): p.seg((-32,y),(32,y),5,(.35,.5,.72),1)
+    T=[(-26,72),(-38,140),(-34,205),(34,205),(38,140),(26,72)]
+    if wear<1:
+        p.line(T,9,close=True,fill=skin,j=1.5); p.line([(-37,158),(37,158),(38,212),(8,214),(0,200),(-8,214),(-38,212)],8,close=True,fill=(1,1,1,1),j=1)
+        for x,y in((-20,182),(18,180)): p.line([(x,y+9),(x-9,y-2),(x-4,y-8),(x,y-3),(x+4,y-8),(x+9,y-2)],3,RED,.4,True,(*RED,1))
+        p.c.save(); p.c.rectangle(-60,40,120,32+140*wear); p.c.clip()
+    if wear>0:
+        p.line(T,9,close=True,fill=body,j=1.5)
+        if who=='dave':
+            for y in(115,155): p.seg((-32,y),(32,y),5,(.35,.5,.72),1)
+    if wear<1: p.c.restore()
     for s,h in zip((-1,1),hands): p.line([(s*28,92),((s*28+h[0])/2+s*14,(92+h[1])/2+8),h],10)
     p.circ(0,0,64,10,fill=skin)
     if who=='dave':
