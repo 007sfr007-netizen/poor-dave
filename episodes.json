@@ -34,7 +34,10 @@
    "topic": "the Sun vanishes",
    "title": "The Sun just vanished. Poor Dave. ☀️",
    "title_tr": "Güneş yok oldu. Zavallı Dave.",
-   "status": "ready, not uploaded (first episode in the new style; upload it on 30 Dec for 19:00)",
+   "status": "scheduled",
+   "publish_at": "2026-12-30T19:00:00+03:00",
+   "video_id": "Z4uk0PKI4Wc",
+   "note": "First episode in the new style.",
    "sources": [
     "https://www.livescience.com/planet-earth/what-would-happen-to-earth-if-the-sun-suddenly-vanished",
     "https://www.popsci.com/science/article/2013-07/if-sun-went-out-how-long-could-life-earth-survive/"
