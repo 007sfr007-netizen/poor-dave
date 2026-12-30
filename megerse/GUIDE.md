@@ -32,3 +32,4 @@ Buffer'ın ücretsiz planı artık YouTube'a otomatik yayın yapmıyor; denemeye
 Ücretsiz planda ayda 20 yayın (her ayın 1'inde yenilenir). Chrome kapalıysa bununla planla; Chrome açıksa hakkı harcama. Önce getBrandSettings: youtubeData UC_xq7oWPcrDRXFqyB6x3E_A olmalı (blogId 9419308).
 createScheduledPost: media = raw.githubusercontent adresi (önce push et, 200 döndüğünü gör), providers youtube, youtubeData type short, privacy public, category EDUCATION, madeForKids false, autoPublish true, saat dilimi Europe/Istanbul. Sonuç belirsizse tekrar denemeden önce getScheduledPosts'a bak. Aynı videoyu iki yoldan birden planlama.
 Her Metricool yayınını videolar.json'da "yol": "metricool" diye yaz; ay içindeki sayıyı oradan say.
+30 Aralık 2026: ilk Metricool yayını (m004) saatinde YouTube'da çıktı, yol çalışıyor.
