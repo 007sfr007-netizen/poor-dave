@@ -40,3 +40,4 @@ Meğerse videoları artık yalnızca Inworld Türk sesleriyle seslendirilir; Edg
 - `sesler` dalında `istek/<ad>.json` yaz (örnek: istek/deve.json; ton İngilizce tarif), push et. GitHub Actions sesi ve kelime zamanlarını `ses/<ad>/` içine koyar, sonra çek. Anahtar GitHub secret'ında (INWORLD_API_KEY); isteme, yazdırma.
 - `ses/<ad>/durum.json` içinde hata varsa eski seslere dönme, sahibine söyle (ücretsiz 70 dakika bitmiş olabilir; kart bağlı değil).
 - Beğenilen örnek: 007, kaynağı `megerse/hikaye007/`. Hayvanlı kısa fabl, insan huyunu yakalar, sonra bugüne döner. Müzik sahibinden gelmedikçe eklenmez.
+- Kısa bilgi videolarında da aynı sesler: satırların ilk alanı ses adı (`('Arda',q,q)`, örnek m005, m006). `istek/mNNN.json` içinde k = `sahne_satir`; ses gelince `python3 kit/ses_al.py <sesler>/ses/mNNN /tmp/megerse/ep1NN`, sonra stills ve render (`voice tr` ÇALIŞTIRMA, o eski sesleri üretir).

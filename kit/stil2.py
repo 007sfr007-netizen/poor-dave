@@ -1,6 +1,7 @@
 """New style kit for both channels (stil2): shaded shapes, camera, big captions, heads, Dave, cat, neighbor, Earth.
 See GUIDE.md and megerse/GUIDE.md. Models: megerse/m003.py (own characters), episodes/ep004.py (Dave)."""
 import sys,os; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import json,os
 from davekit import *
 import davekit
 MAR=(.93,.90,.84); MARD=(.80,.75,.67); OCH=(.72,.30,.22); PLA=(.95,.82,.62); DARK=(.16,.11,.12)
@@ -178,7 +179,11 @@ class Ep(Episode):
     """captions of the new style: two or three big white words with a dark outline, the spoken one yellow, a small pop"""
     def time(s,l):
         super().time(l)
-        for c in s.sc:
+        for i,c in enumerate(s.sc):
+            z=[]  # real word times next to the wav (kit/ses_al.py), if there are any
+            for k,ln in enumerate(c.lines):
+                j=s.wav(l,i,k)+'.json'; z+=[c.at[k]+q for q in json.load(open(j))] if os.path.exists(j) else [None]*len(ln[1 if l=='en' else 2].split())
+            z=iter(z); c.words=[[(a,(lambda r: b if r is None else r)(next(z))) for a,b in g] for g in c.words]
             o=[]
             for g in c.words:
                 cur=[]

@@ -205,12 +205,12 @@ def s6(p,t,s):
             kir(p,t,.3); vombat(p,t,315,1060,.58,'smile',(1,.2),flip=1); koala(p,t,640,930,1.05,'bagir',(-.6,.2),((-160,90),(160,90)),4,g); masa(p,640,1290); cay(p,790,1274,1.0,t,0,1); kup(p,430,1236,30,0,t,1); kup(p,500,1242,30,0,t,0)
             for i in range(14): u=(t*2+i/14)%1; r=random.Random(i); q<1.1 and ell(p,640+r.uniform(-90,90)*u*2.4,1010+60*u+260*u*u,13,16,(.50,.48,.14),5)
         vig(p,.3); yazi(p,"MEĞERSE!",540,610,175,(q-.1)/.2,(1,.86,.25),-.05)
-N=lambda q:('N',q,q)
+N=lambda q:('Arda',q,q); P=lambda ses,q:(ses,q,q)
 S=[Scene([N("Bu hayvan, küp şeklinde kaka yapıyor! Evet, küp!")],s0,gap=.3,music='bounce'),
  Scene([N("Adı vombat. Avustralya'da yaşıyor. Bir gecede, yüze yakın küp bırakıyor.")],s1,gap=.3,music='bounce'),
- Scene([N("Peki poposu kare mi? Hayır, gayet yuvarlak!")],s2,gap=.35,music='calm'),
+ Scene([P("Zeynep","Peki poposu kare mi?"),N("Hayır, gayet yuvarlak!")],s2,gap=.35,music='calm'),
  Scene([N("Sır, on metrelik bağırsağında. Duvarı bir yerde sert, bir yerde esnek. Sıka sıka, küp yapıyor.")],s3,gap=.4,music='chase'),
- Scene([N("Sonra küpleri taşın üstüne koyuyor. Yani diyor ki: Burası benim!")],s4,gap=.4,music='bounce'),
+ Scene([N("Sonra küpleri taşın üstüne koyuyor. Yani diyor ki:"),P("Volkan","Burası benim!")],s4,gap=.4,music='bounce'),
  Scene([N("Yuvarlak olsaydı, yuvarlanıp giderdi.")],s5,gap=.45,music='chase'),
  Scene([N("Meğerse her küp, şeker değilmiş!")],s6,gap=1.0,music='bounce')]
 if __name__=='__main__':

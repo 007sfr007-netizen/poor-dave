@@ -220,11 +220,11 @@ def s6(p,t,s):
         q=t-A
         with cam(p,lerp(400,500,back(q/.3)),1020,lerp(1.7,1.06,back(q/.3)),0,7*max(0,1-q*2),t): salon(p,t); asci(p,t,820,960,.95,'ne',(-1,.2),((-120,330),(140,260))); hindi(p,t,310,990,.95,'smile',(sin(t*5)*.9,0),wet=4,biyik=1,bere=1,hands=((-170,170),(170,200)))
         vig(p,.3); yazi(p,"MEĞERSE!",540,590,165,(q-.1)/.2,(1,.86,.25),-.04); balu(p,400,1590,["Yok, ben","Peruluyum!"],(q-.5)/.2,-20,92)
-N=lambda q:('N',q,q)
+N=lambda q:('Arda',q,q); P=lambda ses,q:(ses,q,q)
 S=[Scene([N("Bu kuşun adı, İngilizcede Türkiye! Ama bizden değil.")],s0,gap=.3,music='bounce'),
  Scene([N("Biz ona hindi diyoruz. Yani, Hindistan'dan gelen!")],s1,gap=.35,music='bounce'),
- Scene([N("Fransızlar da öyle sanmış. Ama Hindistan'da, ona Peru diyenler var!")],s2,gap=.4,music='chase'),
- Scene([N("Portekizliler de Peru diyor. Ama kuş, Perulu da değil!")],s3,gap=.35,music='chase'),
+ Scene([N("Fransızlar da öyle sanmış."),P("Aylin","Ama Hindistan'da, ona Peru diyenler var!")],s2,gap=.4,music='chase'),
+ Scene([N("Portekizliler de Peru diyor."),P("Volkan","Ama kuş, Perulu da değil!")],s3,gap=.35,music='chase'),
  Scene([N("Avrupalılar onu, Türklerin getirdiği bir Afrika tavuğuyla karıştırmış.")],s4,gap=.45,music='calm'),
  Scene([N("Asıl memleketi ise, Meksika ve Kuzey Amerika.")],s5,gap=.4,music='bounce'),
  Scene([N("Meğerse hindi, hiç Hintli değilmiş!")],s6,gap=1.3,music='bounce')]
