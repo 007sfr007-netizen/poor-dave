@@ -44,3 +44,9 @@ Meğerse videoları artık yalnızca Inworld Türk sesleriyle seslendirilir; Edg
 
 ### Metricool kotası (31 Aralık 2026)
 007 saat 10.00'da "Quota exceeded ... Video Uploads per day" hatasıyla çıkmadı: bu, Metricool'un tüm kullanıcılarla ortak YouTube hakkı. 11.34'te yeniden gönderilince çıktı. Hak büyük ihtimalle Türkiye saatiyle 11.00'de sıfırlanıyor; Metricool ile 11.00'den önceye planlama, yayından sonra getScheduledPosts ile durumu kontrol et.
+
+## Fon müziği (31 Aralık 2026, kullanıcının isteği)
+- Her videoda sözsüz fon müziği olsun, çok arkada ve kısık: az duyulsun, Arda'nın sesi hep önde kalsın.
+- Kendi yaptığımız müzik yok (kullanıcı beğenmedi). İzinsiz telifli şarkı videonun içine gömülmez.
+- TikTok: müzik TikTok Studio'da kendi listesinden eklenir. Beğenilen örnek: "Nefes - Ney Enstrümantal" (Ney Defteri), -13 dB, giriş 1 sn, çıkış 3 sn.
+- YouTube: yalnız YouTube Ses Kitaplığı gibi kullanım izni olan parçalar. Uygun parça yoksa müziksiz yayınla ve kullanıcıya söyle.
