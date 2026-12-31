@@ -1,0 +1,95 @@
+{
+ "satirlar": [
+  {
+   "k": "a",
+   "ses": "Arda",
+   "metin": "Önlerinde deniz, arkalarında bir ordu vardı. Kaçacak hiçbir yer yoktu.",
+   "ton": "say tensely, like opening a gripping story",
+   "hiz": 1.05
+  },
+  {
+   "k": "b",
+   "ses": "Arda",
+   "metin": "Hazreti Musa ve kavmi, Firavun'un zulmünden kaçıyordu. Firavun da ordusuyla, peşlerine düştü.",
+   "ton": "say seriously, building tension, lively pace",
+   "hiz": 1.05
+  },
+  {
+   "k": "c",
+   "ses": "Arda",
+   "metin": "İki topluluk birbirini görünce, korkuyla bağırdılar:",
+   "ton": "say tensely, quick",
+   "hiz": 1.05
+  },
+  {
+   "k": "d",
+   "ses": "Elif",
+   "metin": "Eyvah, yakalandık!",
+   "ton": "shout in fear and panic",
+   "hiz": 1.05
+  },
+  {
+   "k": "e",
+   "ses": "Arda",
+   "metin": "Ama Hazreti Musa şöyle dedi:",
+   "ton": "say quietly and respectfully",
+   "hiz": 1.05
+  },
+  {
+   "k": "f",
+   "ses": "Arda",
+   "metin": "Hayır! Rabbim şüphesiz benimledir, bana yol gösterecektir.",
+   "ton": "say firmly and calmly, with deep trust and serenity",
+   "hiz": 1.05
+  },
+  {
+   "k": "g",
+   "ses": "Arda",
+   "metin": "Ve Allah vahyetti: Asan ile denize vur!",
+   "ton": "say powerfully and respectfully",
+   "hiz": 1.05
+  },
+  {
+   "k": "h",
+   "ses": "Arda",
+   "metin": "Deniz, bir anda yarıldı. Her parçası, koca bir dağ gibiydi.",
+   "ton": "say with awe and wonder",
+   "hiz": 1.05
+  },
+  {
+   "k": "i",
+   "ses": "Arda",
+   "metin": "Hepsi karşıya geçip kurtuldu. Firavun da, ardlarından denize girdi.",
+   "ton": "say tensely, lively pace",
+   "hiz": 1.05
+  },
+  {
+   "k": "j",
+   "ses": "Arda",
+   "metin": "Sonra sular, üzerlerine kapandı.",
+   "ton": "say heavily and slowly",
+   "hiz": 1.05
+  },
+  {
+   "k": "k",
+   "ses": "Volkan",
+   "metin": "İnandım! Artık ben de inandım!",
+   "ton": "shout desperately, out of breath, drowning",
+   "hiz": 1.05
+  },
+  {
+   "k": "l",
+   "ses": "Arda",
+   "metin": "Ona şöyle denildi: Şimdi mi?",
+   "ton": "say quietly, heavy and solemn",
+   "hiz": 1.05
+  },
+  {
+   "k": "m",
+   "ses": "Arda",
+   "metin": "Önün deniz, arkan ordu olsa bile, umudunu kesme. Yol bitti sandığın yerde, Allah yeni bir yol açar.",
+   "ton": "say warmly, with deep sincere emotion, closing the story",
+   "hiz": 1.05
+  }
+ ]
+}
