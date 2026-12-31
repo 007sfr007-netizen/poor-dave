@@ -1,2 +1,8 @@
 __pycache__/
 *.wav
+node_modules
+megerse/hikaye*/p.html
+megerse/hikaye*/*.jpg
+megerse/hikaye*/*.mp4
+megerse/hikaye*/*.log
+megerse/hikaye*/l.txt
