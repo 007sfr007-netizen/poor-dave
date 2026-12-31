@@ -1,0 +1,81 @@
+{
+ "satirlar": [
+  {
+   "k": "a",
+   "ses": "Arda",
+   "metin": "Onu kuyuya atanlar, kendi kardeşleriydi.",
+   "ton": "say intensely, like opening a gripping story",
+   "hiz": 1.08
+  },
+  {
+   "k": "b",
+   "ses": "Arda",
+   "metin": "Babaları, Hazreti Yusuf'u çok seviyordu. Kıskandılar.",
+   "ton": "say with tension, lively pace",
+   "hiz": 1.08
+  },
+  {
+   "k": "c",
+   "ses": "Volkan",
+   "metin": "Atın onu kuyunun dibine!",
+   "ton": "shout harshly and coldly",
+   "hiz": 1.08
+  },
+  {
+   "k": "d",
+   "ses": "Arda",
+   "metin": "Kuyu karanlıktı. Ama Allah, onu yalnız bırakmadı.",
+   "ton": "say softly, with deep trust",
+   "hiz": 1.08
+  },
+  {
+   "k": "e",
+   "ses": "Arda",
+   "metin": "Bir kervan onu buldu. Birkaç paraya satıldı.",
+   "ton": "say with sadness, lively pace",
+   "hiz": 1.08
+  },
+  {
+   "k": "f",
+   "ses": "Arda",
+   "metin": "Yıllar sonra kardeşleri, kıtlıkta Mısır'a yardım istemeye geldi.",
+   "ton": "say with rising suspense, lively pace",
+   "hiz": 1.08
+  },
+  {
+   "k": "g",
+   "ses": "Arda",
+   "metin": "Hazinelerin başındaki kişi, Hazreti Yusuf'tu!",
+   "ton": "say with awe, a dramatic reveal",
+   "hiz": 1.08
+  },
+  {
+   "k": "h",
+   "ses": "Volkan",
+   "metin": "Yoksa sen, Yusuf musun?",
+   "ton": "say shocked, trembling, almost whispering",
+   "hiz": 1.08
+  },
+  {
+   "k": "i",
+   "ses": "Arda",
+   "metin": "İntikam alabilirdi. Ama şöyle dedi:",
+   "ton": "say quietly and respectfully",
+   "hiz": 1.08
+  },
+  {
+   "k": "j",
+   "ses": "Arda",
+   "metin": "Bugün size kınama yok. Allah sizi bağışlasın.",
+   "ton": "say calmly, with mercy and dignity",
+   "hiz": 1.08
+  },
+  {
+   "k": "k",
+   "ses": "Arda",
+   "metin": "Seni attıkları kuyu, bazen saraya giden yoldur.",
+   "ton": "say warmly, with deep sincere emotion, closing the story",
+   "hiz": 1.08
+  }
+ ]
+}
