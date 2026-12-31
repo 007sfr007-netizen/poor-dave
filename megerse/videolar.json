@@ -89,14 +89,29 @@
    "no": 10,
    "konu": "Ateş böceği ve kör köstebek: ışığın sönünce kim gelir (hayvan hikâyesi, Inworld sesleri)",
    "baslik": "Işığı sönünce onu HERKES terk etti. Biri hariç! 🪲",
-   "durum": "planlanıyor",
+   "durum": "planlandı",
    "yayin": "2027-01-01 13:00",
    "yol": "metricool",
    "tarih": "2026-12-31",
    "tiktok": {
     "yayin": "2027-01-01 13:00",
     "yol": "metricool",
-    "durum": "planlanıyor"
+    "durum": "planlandı"
+   }
+  },
+  {
+   "no": 11,
+   "konu": "Hz. İbrahim, kırılan putlar ve ateş (dini hikâye, Inworld sesleri)",
+   "baslik": "Bütün putlar kırıldı, BİRİ HARİÇ! Cevabı herkesi susturdu 🔥",
+   "durum": "planlandı",
+   "yayin": "2027-01-01 19:00",
+   "yol": "metricool",
+   "tarih": "2026-12-31",
+   "kaynak": "Enbiyâ 57-70; TDV İslâm Ansiklopedisi, İbrâhim",
+   "tiktok": {
+    "yayin": "2027-01-01 19:00",
+    "yol": "metricool",
+    "durum": "planlandı"
    }
   }
  ],
@@ -114,10 +129,22 @@
   "Türk lokumunun hikâyesi",
   "Yoğurt kelimesi dünyaya bizden yayıldı",
   "Ahtapotun üç kalbi ve mavi kanı",
-  "İstanbul'da kahvenin yasaklandığı günler (hafif anlat, padişah çizme)"
+  "İstanbul'da kahvenin yasaklandığı günler (hafif anlat, padişah çizme)",
+  "HİKÂYE: Sesi güzel diye kafese konan kuş; susunca kapısı açılır (hayvan, bugüne dönüş: yeteneğin yüzünden tutulduğun yer)",
+  "HİKÂYE: Sürünün hep en arkasında yürüyen yaşlı fil; herkes yavaş der, meğer düşenleri topluyormuş",
+  "HİKÂYE: Kirpi sarılmak ister, herkes dikenine bakar; dikenlerin neden çıktığını yalnız biri sorar",
+  "HİKÂYE: Kendi yuvasını hep erteleyen kunduz: herkese baraj yapar, sel gelince evsiz kalır",
+  "HİKÂYE: Aynadaki aslana kızan aslan: gölde gördüğü düşman kendisi",
+  "HİKÂYE: Karıncanın sözü ve Hz. Süleyman (Neml 18-19; peygamber çizilmez)",
+  "HİKÂYE: Hz. Yunus balığın karnında (Enbiyâ 87-88, Sâffât 139-148; peygamber çizilmez)",
+  "HİKÂYE: Fil ordusu ve ebabil kuşları (Fîl suresi)",
+  "HİKÂYE: İki bahçe sahibi, malıyla övünen adam (Kehf 32-44)",
+  "HİKÂYE: Ashâb-ı Kehf, uyuyan gençler ve eski para (Kehf 9-26)",
+  "HİKÂYE: Susuz köpeğe ayakkabısıyla su veren adam (Buhârî ve Müslim'den doğrula)"
  ],
  "ogrenilenler": [
   "29 Aralık: Derinkuyu ve Esneme izleyenlerin %49 ve %43'ünü tuttu, ortalama 23/47 sn. Yavaş giriş ve uzunluk düzeltildi; m003 yeni tarzın ilki.",
-  "30 Aralık: 005 ve 006 hazırlanırken Chrome kapalıydı, izlenme oranları okunamadı. Sonraki açık Chrome'da 003-006 karşılaştırılsın."
+  "30 Aralık: 005 ve 006 hazırlanırken Chrome kapalıydı, izlenme oranları okunamadı. Sonraki açık Chrome'da 003-006 karşılaştırılsın.",
+  "31 Aralık: 010 ve 011 hazırlanırken Chrome yoktu, izlenme oranları okunamadı; ikisi de Metricool ile, YouTube'da müziksiz planlandı. Gece sahnesi için ışık haritası (hikaye010 dark()) iyi sonuç verdi."
  ]
 }
