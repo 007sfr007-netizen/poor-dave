@@ -1,0 +1,102 @@
+{
+ "satirlar": [
+  {
+   "k": "a",
+   "ses": "Arda",
+   "metin": "Ateş böceğinin ışığı söndü. Ve herkes, ona kızdı.",
+   "ton": "say intriguingly and seriously, like opening a gripping story",
+   "hiz": 1.05
+  },
+  {
+   "k": "b",
+   "ses": "Arda",
+   "metin": "Oysa her gece, bütün ormanın yolunu o aydınlatırdı.",
+   "ton": "say in a warm engaging storyteller voice, natural lively pace",
+   "hiz": 1.05
+  },
+  {
+   "k": "c1",
+   "ses": "Elif",
+   "metin": "Cevizimi düşürdüm, bana ışık tut!",
+   "ton": "say hurriedly and bossy, lively",
+   "hiz": 1.05
+  },
+  {
+   "k": "c2",
+   "ses": "Aylin",
+   "metin": "Biraz daha parla, göremiyorum!",
+   "ton": "say impatiently and demanding",
+   "hiz": 1.05
+  },
+  {
+   "k": "d",
+   "ses": "Arda",
+   "metin": "Hiçbirine hayır demedi. Yorulduğunu da, kimseye söylemedi.",
+   "ton": "say in a warm storyteller voice with quiet compassion",
+   "hiz": 1.05
+  },
+  {
+   "k": "e",
+   "ses": "Arda",
+   "metin": "Bir gece, gücü bitti. Işığı titredi, titredi, ve söndü.",
+   "ton": "say softly, sadly, building suspense",
+   "hiz": 1.05
+  },
+  {
+   "k": "f1",
+   "ses": "Aylin",
+   "metin": "Tam da bana lazımken mi söndün?",
+   "ton": "say annoyed and accusing",
+   "hiz": 1.05
+  },
+  {
+   "k": "f2",
+   "ses": "Elif",
+   "metin": "Boş ver onu, başka ışık buluruz!",
+   "ton": "say dismissively and carelessly",
+   "hiz": 1.05
+  },
+  {
+   "k": "g",
+   "ses": "Arda",
+   "metin": "Hepsi çekip gitti. Kimse, neyin var diye sormadı.",
+   "ton": "say with quiet disappointment",
+   "hiz": 1.05
+  },
+  {
+   "k": "h",
+   "ses": "Arda",
+   "metin": "Tam o sırada, toprak kıpırdadı. Yaşlı bir köstebek çıkageldi.",
+   "ton": "say softly with curiosity and hope",
+   "hiz": 1.05
+  },
+  {
+   "k": "i",
+   "ses": "Zeynep",
+   "metin": "Boşuna geldin. Artık ışığım yok.",
+   "ton": "say very sadly, small tired voice, almost crying",
+   "hiz": 1.05
+  },
+  {
+   "k": "j",
+   "ses": "Volkan",
+   "metin": "Benim gözlerim görmez, evlat. Işığını hiç görmedim ki. Ben, senin için geldim.",
+   "ton": "say gently and warmly, an old kind hoarse voice, moving",
+   "hiz": 1.05
+  },
+  {
+   "k": "k",
+   "ses": "Arda",
+   "metin": "Telefonun da, hep birine bir şey lazım olunca mı çalıyor?",
+   "ton": "say directly to a friend, sincerely",
+   "hiz": 1.05
+  },
+  {
+   "k": "l",
+   "ses": "Arda",
+   "metin": "Işığın yanarken, gelenleri sayma. Söndüğü gün kim geldi, ona bak.",
+   "ton": "say warmly and gently, with sincere emotion, closing the story",
+   "hiz": 1.05
+  }
+ ]
+}
