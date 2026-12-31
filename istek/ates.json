@@ -1,0 +1,109 @@
+{
+ "satirlar": [
+  {
+   "k": "a",
+   "ses": "Arda",
+   "metin": "Tapınaktaki bütün putlar kırılmıştı. Biri hariç!",
+   "ton": "say intriguingly and tensely, like opening a gripping mystery",
+   "hiz": 1.05
+  },
+  {
+   "k": "b",
+   "ses": "Arda",
+   "metin": "Halk şehre dönünce, gözlerine inanamadı.",
+   "ton": "say with suspense, lively pace",
+   "hiz": 1.05
+  },
+  {
+   "k": "c",
+   "ses": "Volkan",
+   "metin": "Bunu tanrılarımıza kim yaptı?",
+   "ton": "shout angrily, shocked",
+   "hiz": 1.05
+  },
+  {
+   "k": "d",
+   "ses": "Arda",
+   "metin": "Hazreti İbrahim'i getirdiler. Çünkü o, putlara tapmayı reddediyordu.",
+   "ton": "say seriously, building tension, lively pace",
+   "hiz": 1.05
+  },
+  {
+   "k": "e",
+   "ses": "Arda",
+   "metin": "Hazreti İbrahim, şöyle dedi:",
+   "ton": "say quietly and respectfully",
+   "hiz": 1.05
+  },
+  {
+   "k": "f",
+   "ses": "Arda",
+   "metin": "Belki şu büyükleri yapmıştır. Konuşabiliyorlarsa, onlara sorun!",
+   "ton": "say calmly and confidently, clear and dignified",
+   "hiz": 1.05
+  },
+  {
+   "k": "g",
+   "ses": "Arda",
+   "metin": "Herkes sustu. Haksız olduklarını, içlerinden anladılar.",
+   "ton": "say quietly, with weight",
+   "hiz": 1.05
+  },
+  {
+   "k": "h",
+   "ses": "Volkan",
+   "metin": "Bunların konuşamadığını, sen de biliyorsun!",
+   "ton": "say angrily and defensively",
+   "hiz": 1.05
+  },
+  {
+   "k": "i",
+   "ses": "Arda",
+   "metin": "Cevap, kendi ağızlarından çıkmıştı. Ama yine de kabul etmediler.",
+   "ton": "say with quiet irony and disappointment",
+   "hiz": 1.05
+  },
+  {
+   "k": "j",
+   "ses": "Volkan",
+   "metin": "Yakın onu! Tanrılarınıza yardım edin!",
+   "ton": "shout furiously to a crowd",
+   "hiz": 1.05
+  },
+  {
+   "k": "k",
+   "ses": "Arda",
+   "metin": "Koca bir ateş yaktılar. Ve onu, ateşe attılar.",
+   "ton": "say heavily and tensely",
+   "hiz": 1.05
+  },
+  {
+   "k": "l",
+   "ses": "Arda",
+   "metin": "İşte o an, Allah ateşe emretti:",
+   "ton": "say quietly with awe and deep respect",
+   "hiz": 1.05
+  },
+  {
+   "k": "m",
+   "ses": "Arda",
+   "metin": "Ey ateş! İbrahim'e karşı, serin ve esenlik ol!",
+   "ton": "say powerfully and respectfully",
+   "hiz": 1.05
+  },
+  {
+   "k": "n",
+   "ses": "Arda",
+   "metin": "Ateş yandı. Ama onu yakmadı.",
+   "ton": "say softly with wonder",
+   "hiz": 1.05
+  },
+  {
+   "k": "o",
+   "ses": "Arda",
+   "metin": "Doğru yolda, tek başına kalsan da korkma. Ateşe bile sözü geçen, bir Rabbin var.",
+   "ton": "say warmly, with deep sincere emotion, closing the story",
+   "hiz": 1.05
+  }
+ ]
+}
