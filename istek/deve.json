@@ -1,0 +1,118 @@
+{
+ "satirlar": [
+  {
+   "k": "a",
+   "ses": "Arda",
+   "metin": "Koca bir deveyi, küçücük bir tüy yıktı.",
+   "ton": "say intriguingly, like opening a gripping story"
+  },
+  {
+   "k": "b",
+   "ses": "Arda",
+   "metin": "Ama asıl suçlu, tüy değildi.",
+   "ton": "say mysteriously"
+  },
+  {
+   "k": "c",
+   "ses": "Arda",
+   "metin": "Bu deve yıllarca yük taşıdı. Bir kez bile sesini çıkarmadı.",
+   "ton": "say in a warm engaging storyteller voice, natural pace"
+  },
+  {
+   "k": "d",
+   "ses": "Arda",
+   "metin": "Sesi çıkmıyor diye, her gelen sırtına bir taş daha koydu.",
+   "ton": "say in a warm engaging storyteller voice, natural pace"
+  },
+  {
+   "k": "e1",
+   "ses": "Aylin",
+   "metin": "Sen güçlüsün, taşırsın!",
+   "ton": "say cheerfully and carelessly"
+  },
+  {
+   "k": "e2",
+   "ses": "Elif",
+   "metin": "Bu da benden olsun.",
+   "ton": "say casually with a smile"
+  },
+  {
+   "k": "e3",
+   "ses": "Zeynep",
+   "metin": "Bir taştan ne çıkar?",
+   "ton": "say playfully and cheekily"
+  },
+  {
+   "k": "f",
+   "ses": "Arda",
+   "metin": "Dizleri titriyordu. Ama kimse, iyi misin diye sormadı.",
+   "ton": "say with sadness and compassion"
+  },
+  {
+   "k": "g",
+   "ses": "Arda",
+   "metin": "Derken bir gün, sırtına bir tüy kondu.",
+   "ton": "say softly, building suspense"
+  },
+  {
+   "k": "h",
+   "ses": "Arda",
+   "metin": "Ve deve çöktü.",
+   "ton": "say heavily and sadly"
+  },
+  {
+   "k": "i",
+   "ses": "Arda",
+   "metin": "Herkes başına toplanıp güldü.",
+   "ton": "say with quiet disappointment"
+  },
+  {
+   "k": "j1",
+   "ses": "Aylin",
+   "metin": "Bir tüye mi çöktün?",
+   "ton": "say mockingly while laughing"
+  },
+  {
+   "k": "j2",
+   "ses": "Elif",
+   "metin": "Amma da abarttın!",
+   "ton": "say mockingly"
+  },
+  {
+   "k": "j3",
+   "ses": "Zeynep",
+   "metin": "Ben olsam taşırdım!",
+   "ton": "say boastfully and playfully"
+  },
+  {
+   "k": "k",
+   "ses": "Volkan",
+   "metin": "Beni yıkan tüy değildi. Ondan önce koyduklarınızdı.",
+   "ton": "say in a tired, deeply hurt voice"
+  },
+  {
+   "k": "l",
+   "ses": "Arda",
+   "metin": "Sen de bazen, küçücük bir söze patlarsın.",
+   "ton": "say directly to a friend, sincerely"
+  },
+  {
+   "k": "m",
+   "ses": "Aylin",
+   "metin": "Bu kadar şeye mi kızdın?",
+   "ton": "say surprised and dismissive"
+  },
+  {
+   "k": "n",
+   "ses": "Arda",
+   "metin": "Herkes o son sözü konuşur. Yıllardır ne taşıdığını, kimse sormaz.",
+   "ton": "say with sincere emotion"
+  },
+  {
+   "k": "o",
+   "ses": "Arda",
+   "metin": "Güçlü duran birine, bugün bir kez sor: Sırtında ne var?",
+   "ton": "say warmly and gently, closing the story"
+  }
+ ]
+}
