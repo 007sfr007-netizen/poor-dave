@@ -1,0 +1,67 @@
+{
+ "satirlar": [
+  {
+   "k": "0_0",
+   "ses": "Arda",
+   "metin": "Bu kuşun adı, İngilizcede Türkiye! Ama bizden değil.",
+   "ton": "say intriguingly, lively pace",
+   "hiz": 1.08
+  },
+  {
+   "k": "1_0",
+   "ses": "Arda",
+   "metin": "Biz ona hindi diyoruz. Yani, Hindistan'dan gelen!",
+   "ton": "say playfully",
+   "hiz": 1.08
+  },
+  {
+   "k": "2_0",
+   "ses": "Arda",
+   "metin": "Fransızlar da öyle sanmış.",
+   "ton": "say amused",
+   "hiz": 1.08
+  },
+  {
+   "k": "2_1",
+   "ses": "Aylin",
+   "metin": "Ama Hindistan'da, ona Peru diyenler var!",
+   "ton": "say surprised and amused",
+   "hiz": 1.08
+  },
+  {
+   "k": "3_0",
+   "ses": "Arda",
+   "metin": "Portekizliler de Peru diyor.",
+   "ton": "say amused",
+   "hiz": 1.08
+  },
+  {
+   "k": "3_1",
+   "ses": "Volkan",
+   "metin": "Ama kuş, Perulu da değil!",
+   "ton": "say grumpily and boldly",
+   "hiz": 1.08
+  },
+  {
+   "k": "4_0",
+   "ses": "Arda",
+   "metin": "Avrupalılar onu, Türklerin getirdiği bir Afrika tavuğuyla karıştırmış.",
+   "ton": "say like explaining a funny mix-up, lively pace",
+   "hiz": 1.08
+  },
+  {
+   "k": "5_0",
+   "ses": "Arda",
+   "metin": "Asıl memleketi ise, Meksika ve Kuzey Amerika.",
+   "ton": "say like revealing the answer",
+   "hiz": 1.08
+  },
+  {
+   "k": "6_0",
+   "ses": "Arda",
+   "metin": "Meğerse hindi, hiç Hintli değilmiş!",
+   "ton": "say with a big funny reveal",
+   "hiz": 1.08
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "satirlar": [
+  {
+   "k": "0_0",
+   "ses": "Arda",
+   "metin": "Bu hayvan, küp şeklinde kaka yapıyor! Evet, küp!",
+   "ton": "say amazed, hooking the listener",
+   "hiz": 1.08
+  },
+  {
+   "k": "1_0",
+   "ses": "Arda",
+   "metin": "Adı vombat. Avustralya'da yaşıyor. Bir gecede, yüze yakın küp bırakıyor.",
+   "ton": "say playfully, lively pace",
+   "hiz": 1.08
+  },
+  {
+   "k": "2_0",
+   "ses": "Zeynep",
+   "metin": "Peki poposu kare mi?",
+   "ton": "say curiously and cheekily",
+   "hiz": 1.08
+  },
+  {
+   "k": "2_1",
+   "ses": "Arda",
+   "metin": "Hayır, gayet yuvarlak!",
+   "ton": "say with amusement",
+   "hiz": 1.08
+  },
+  {
+   "k": "3_0",
+   "ses": "Arda",
+   "metin": "Sır, on metrelik bağırsağında. Duvarı bir yerde sert, bir yerde esnek. Sıka sıka, küp yapıyor.",
+   "ton": "say like revealing a secret, lively pace",
+   "hiz": 1.08
+  },
+  {
+   "k": "4_0",
+   "ses": "Arda",
+   "metin": "Sonra küpleri taşın üstüne koyuyor. Yani diyor ki:",
+   "ton": "say playfully",
+   "hiz": 1.08
+  },
+  {
+   "k": "4_1",
+   "ses": "Volkan",
+   "metin": "Burası benim!",
+   "ton": "say grumpily and boldly",
+   "hiz": 1.08
+  },
+  {
+   "k": "5_0",
+   "ses": "Arda",
+   "metin": "Yuvarlak olsaydı, yuvarlanıp giderdi.",
+   "ton": "say lightly, amused",
+   "hiz": 1.08
+  },
+  {
+   "k": "6_0",
+   "ses": "Arda",
+   "metin": "Meğerse her küp, şeker değilmiş!",
+   "ton": "say with a big funny reveal",
+   "hiz": 1.08
+  }
+ ]
+}
