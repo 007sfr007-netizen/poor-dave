@@ -102,17 +102,18 @@ def kar(p,t,n=46):
 DSK=(.99,.84,.36); FUR=(.56,.57,.64)
 def ayak(p,x,y,col,q=1): shape(p,[(x-26*q,y-18),(x+34*q,y-18),(x+44*q,y+16),(x-28*q,y+16)],col,8,.25)
 def dave(p,t,x=0,y=0,sc=1,f='smile',look=(0,0),hands=((-120,300),(120,300)),feet=((-48,520),(48,520)),wear='pajama',wet=0,rot=0,tint=None,shades=False,shoes=(.99,.84,.36),k=0):
-    """Dave standing. Head centre 0,0 (radius 95), hips 340, soles 535. wear: pajama | shorts | coat"""
+    """Dave standing. Head centre 0,0 (radius 95), hips 340, soles 535. wear: pajama | shorts | coat | tee"""
     s=DSK if tint is None else tuple(lerp(a,b,tint[3]) for a,b in zip(DSK,tint)); BL=(.42,.62,.90); b=4*sin(t*3+k)
     with at(p,x,y,sc,rot):
         for q,g in zip((-1,1),feet):
-            m=((q*40+g[0])/2+q*10,(330+g[1])/2); limb(p,[(q*40,320),m,g],s if wear=='shorts' else BL if wear=='pajama' else (.35,.33,.42),34); ayak(p,g[0],g[1]+4,shoes)
+            m=((q*40+g[0])/2+q*10,(330+g[1])/2); limb(p,[(q*40,320),m,g],s if wear=='shorts' else BL if wear=='pajama' else (.30,.40,.62) if wear=='tee' else (.35,.33,.42),34); ayak(p,g[0],g[1]+4,shoes)
         T=[(-40,86+b),(-88,124+b),(-96,240),(-92,352),(0,364),(92,352),(96,240),(88,124+b),(40,86+b)]
-        shape(p,T,{'pajama':BL,'shorts':s,'coat':(.86,.32,.26)}[wear],10,.30)
+        shape(p,T,{'pajama':BL,'shorts':s,'coat':(.86,.32,.26),'tee':(.24,.66,.60)}[wear],10,.30)
         c=p.c; c.save(); path(c,T); c.clip()
         if wear=='pajama': [p.line([(-110,yy),(0,yy+14),(110,yy)],13,(.80,.89,.99),0) for yy in(150,205,260,315)]
         elif wear=='shorts':
             c.rectangle(-120,268,240,120); lg(c,-100,0,100,0,(0,(.95,.42,.34)),(1,(.70,.20,.24))); c.fill(); p.seg((-110,268),(110,268),9); [ell(p,xx,yy,13,13,(1,.9,.5)) for xx,yy in((-60,302),(-6,328),(48,300),(80,336),(-86,340))]; ell(p,4,238,6,7,INK)
+        elif wear=='tee': rect(p,(.30,.40,.62),-120,300,240,90); p.seg((-110,300),(110,300),9); ell(p,0,205,46,46,(1,.86,.30),7); big(c,'D',228,66,INK,x=0,out=False)
         c.restore(); path(c,T); c.set_source_rgb(*INK); c.set_line_width(10); c.stroke()
         for q,h in zip((-1,1),hands): limb(p,[(q*78,138+b),((q*84+h[0])/2+q*24,(140+h[1])/2+22),h],BL if wear=='pajama' else (.86,.32,.26) if wear=='coat' else s,30); ell(p,h[0],h[1],25,24,s,8)
         with at(p,0,b,1,.03*sin(t*2.1+k)): davebas(p,t,s,f,look,wet,shades,k,INK if tint is None else (.90,.97,1))
