@@ -41,3 +41,6 @@ Meğerse videoları artık yalnızca Inworld Türk sesleriyle seslendirilir; Edg
 - `ses/<ad>/durum.json` içinde hata varsa eski seslere dönme, sahibine söyle (ücretsiz 70 dakika bitmiş olabilir; kart bağlı değil).
 - Beğenilen örnek: 007, kaynağı `megerse/hikaye007/`. Hayvanlı kısa fabl, insan huyunu yakalar, sonra bugüne döner. Müzik sahibinden gelmedikçe eklenmez.
 - Kısa bilgi videolarında da aynı sesler: satırların ilk alanı ses adı (`('Arda',q,q)`, örnek m005, m006). `istek/mNNN.json` içinde k = `sahne_satir`; ses gelince `python3 kit/ses_al.py <sesler>/ses/mNNN /tmp/megerse/ep1NN`, sonra stills ve render (`voice tr` ÇALIŞTIRMA, o eski sesleri üretir).
+
+### Metricool kotası (31 Aralık 2026)
+007 saat 10.00'da "Quota exceeded ... Video Uploads per day" hatasıyla çıkmadı: bu, Metricool'un tüm kullanıcılarla ortak YouTube hakkı. 11.34'te yeniden gönderilince çıktı. Hak büyük ihtimalle Türkiye saatiyle 11.00'de sıfırlanıyor; Metricool ile 11.00'den önceye planlama, yayından sonra getScheduledPosts ile durumu kontrol et.
