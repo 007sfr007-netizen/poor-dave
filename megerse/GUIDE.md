@@ -33,3 +33,10 @@ Buffer'ın ücretsiz planı artık YouTube'a otomatik yayın yapmıyor; denemeye
 createScheduledPost: media = raw.githubusercontent adresi (önce push et, 200 döndüğünü gör), providers youtube, youtubeData type short, privacy public, category EDUCATION, madeForKids false, autoPublish true, saat dilimi Europe/Istanbul. Sonuç belirsizse tekrar denemeden önce getScheduledPosts'a bak. Aynı videoyu iki yoldan birden planlama.
 Her Metricool yayınını videolar.json'da "yol": "metricool" diye yaz; ay içindeki sayıyı oradan say.
 30 Aralık 2026: ilk Metricool yayını (m004) saatinde YouTube'da çıktı, yol çalışıyor.
+
+## Sesler ve yeni hikâye tarzı (31 Aralık 2026, sahibinin kararı: bundan sonra hep bu sesler)
+Meğerse videoları artık yalnızca Inworld Türk sesleriyle seslendirilir; Edge sesleri (Emel, Ahmet, çok dilli sesler) kullanılmaz.
+- Arda: başrol erkek / anlatıcı. Volkan: boğuk, yorgun ya da sert karakter. Aylin ve Elif: kadın karakterler. Zeynep: küçük, çocuksu karakter.
+- `sesler` dalında `istek/<ad>.json` yaz (örnek: istek/deve.json; ton İngilizce tarif), push et. GitHub Actions sesi ve kelime zamanlarını `ses/<ad>/` içine koyar, sonra çek. Anahtar GitHub secret'ında (INWORLD_API_KEY); isteme, yazdırma.
+- `ses/<ad>/durum.json` içinde hata varsa eski seslere dönme, sahibine söyle (ücretsiz 70 dakika bitmiş olabilir; kart bağlı değil).
+- Beğenilen örnek: 007, kaynağı `megerse/hikaye007/`. Hayvanlı kısa fabl, insan huyunu yakalar, sonra bugüne döner. Müzik sahibinden gelmedikçe eklenmez.
