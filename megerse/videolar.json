@@ -113,6 +113,21 @@
     "yol": "metricool",
     "durum": "iptal"
    }
+  },
+  {
+   "no": 12,
+   "konu": "Hz. Yusuf'un kuyuya atılması ve affı (dini hikâye, sahibinin isteği, Inworld sesleri)",
+   "baslik": "Kardeşleri onu KUYUYA attı. Yıllar sonra karşılarındaydı! 😱",
+   "durum": "planlandı",
+   "yayin": "2027-01-01 13:00",
+   "yol": "metricool",
+   "tarih": "2026-12-31",
+   "kaynak": "Yûsuf 8-20, 55, 58, 88-92",
+   "tiktok": {
+    "yayin": "2027-01-01 13:00",
+    "yol": "metricool",
+    "durum": "planlandı"
+   }
   }
  ],
  "fikirler": [
@@ -145,6 +160,7 @@
  "ogrenilenler": [
   "29 Aralık: Derinkuyu ve Esneme izleyenlerin %49 ve %43'ünü tuttu, ortalama 23/47 sn. Yavaş giriş ve uzunluk düzeltildi; m003 yeni tarzın ilki.",
   "30 Aralık: 005 ve 006 hazırlanırken Chrome kapalıydı, izlenme oranları okunamadı. Sonraki açık Chrome'da 003-006 karşılaştırılsın.",
-  "31 Aralık: 010 ve 011 hazırlanırken Chrome yoktu, izlenme oranları okunamadı; ikisi de Metricool ile, YouTube'da müziksiz planlandı. Gece sahnesi için ışık haritası (hikaye010 dark()) iyi sonuç verdi."
+  "31 Aralık: 010 ve 011 hazırlanırken Chrome yoktu, izlenme oranları okunamadı; ikisi de Metricool ile, YouTube'da müziksiz planlandı. Gece sahnesi için ışık haritası (hikaye010 dark()) iyi sonuç verdi.",
+  "31 Aralık, sahibinin tepkisi: 010 (62 sn) ve 011 (65 sn) çok uzun, konular beğenilmedi; Hz. Yusuf'un kuyusunu kendisi istedi (012, 39 sn)."
  ]
 }
