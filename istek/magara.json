@@ -1,0 +1,88 @@
+{
+ "satirlar": [
+  {
+   "k": "a",
+   "ses": "Arda",
+   "metin": "Mekke'nin en güçlü adamlarını, incecik bir örümcek ağı durdurdu.",
+   "ton": "say intriguingly, like opening a gripping story",
+   "hiz": 1.04
+  },
+  {
+   "k": "b",
+   "ses": "Arda",
+   "metin": "Peygamberimiz, Mekke'den hicret ediyordu. Müşrikler, onu öldürmek için peşindeydi.",
+   "ton": "say tensely, serious",
+   "hiz": 1.04
+  },
+  {
+   "k": "c",
+   "ses": "Arda",
+   "metin": "Hazreti Ebu Bekir'le birlikte, Sevr Mağarası'na sığındılar.",
+   "ton": "say in a warm, respectful storyteller voice, lively pace",
+   "hiz": 1.04
+  },
+  {
+   "k": "d",
+   "ses": "Arda",
+   "metin": "Rivayete göre küçücük bir örümcek, mağaranın ağzına ağını ördü.",
+   "ton": "say softly, with wonder",
+   "hiz": 1.04
+  },
+  {
+   "k": "e",
+   "ses": "Arda",
+   "metin": "İz süren müşrikler, mağaranın önüne kadar geldi. Eğilip baksalar, göreceklerdi.",
+   "ton": "say tensely, building suspense",
+   "hiz": 1.04
+  },
+  {
+   "k": "f",
+   "ses": "Arda",
+   "metin": "Hazreti Ebu Bekir endişelendi. Peygamberimiz ona şöyle dedi:",
+   "ton": "say quietly and respectfully",
+   "hiz": 1.04
+  },
+  {
+   "k": "g",
+   "ses": "Arda",
+   "metin": "Üzülme, Allah bizimle beraberdir.",
+   "ton": "say very calmly, with deep serenity and trust",
+   "hiz": 1.04
+  },
+  {
+   "k": "h",
+   "ses": "Arda",
+   "metin": "O sırada biri, girişteki ağı fark etti.",
+   "ton": "say with suspense",
+   "hiz": 1.04
+  },
+  {
+   "k": "i",
+   "ses": "Volkan",
+   "metin": "Burada örümcek ağı var. İçeri giren olsa, bozulurdu!",
+   "ton": "say gruffly and confidently",
+   "hiz": 1.04
+  },
+  {
+   "k": "j",
+   "ses": "Arda",
+   "metin": "Ve hepsi, geri dönüp gitti.",
+   "ton": "say with relief",
+   "hiz": 1.04
+  },
+  {
+   "k": "k",
+   "ses": "Elif",
+   "metin": "Kur'an'da, evlerin en çürüğü diye anılır örümceğin evi.",
+   "ton": "say gently and thoughtfully",
+   "hiz": 1.04
+  },
+  {
+   "k": "l",
+   "ses": "Arda",
+   "metin": "Ama Allah dilerse, en çürük ağ bile, en sağlam kaleye dönüşür.",
+   "ton": "say warmly, with deep sincere emotion, closing the story",
+   "hiz": 1.04
+  }
+ ]
+}
