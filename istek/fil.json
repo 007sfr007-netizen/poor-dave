@@ -1,0 +1,109 @@
+{
+ "satirlar": [
+  {
+   "k": "a",
+   "ses": "Arda",
+   "metin": "Bu sürüde herkes, yaşlı file kızıyordu.",
+   "ton": "say intriguingly, like opening a gripping story, lively natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "b",
+   "ses": "Arda",
+   "metin": "Çünkü o, hep en arkada yürüyordu.",
+   "ton": "say in a warm engaging storyteller voice, natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "c",
+   "ses": "Aylin",
+   "metin": "Yine mi geride kaldın?",
+   "ton": "say annoyed and impatient",
+   "hiz": 1.05
+  },
+  {
+   "k": "d",
+   "ses": "Elif",
+   "metin": "Senin yüzünden hep geç kalıyoruz!",
+   "ton": "say angrily, complaining",
+   "hiz": 1.05
+  },
+  {
+   "k": "e",
+   "ses": "Arda",
+   "metin": "Yaşlı fil hiçbir şey demedi, arkadan yürümeye devam etti.",
+   "ton": "say with quiet compassion, natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "f",
+   "ses": "Arda",
+   "metin": "Bir gün sürü onu beklemedi, hızla uzaklaştı.",
+   "ton": "say with growing tension, natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "g",
+   "ses": "Arda",
+   "metin": "Su başına vardıklarında, anne fil etrafına baktı. Yavrusu yoktu.",
+   "ton": "say with suspense, then quietly alarmed",
+   "hiz": 1.06
+  },
+  {
+   "k": "h",
+   "ses": "Aylin",
+   "metin": "Yavrum! Yavrum nerede?",
+   "ton": "cry out in panic, a frightened mother",
+   "hiz": 1.0
+  },
+  {
+   "k": "i",
+   "ses": "Arda",
+   "metin": "Tam o sırada, tozların içinden yaşlı fil göründü. Yavruyu da yanında getiriyordu.",
+   "ton": "say with relief and wonder, natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "j",
+   "ses": "Zeynep",
+   "metin": "Anne, ben hep düşüyorum. Beni her gün o kaldırıyor.",
+   "ton": "say innocently and sweetly, a small child",
+   "hiz": 1.0
+  },
+  {
+   "k": "k",
+   "ses": "Aylin",
+   "metin": "Neden bize hiç söylemedin?",
+   "ton": "say softly, ashamed and moved",
+   "hiz": 1.0
+  },
+  {
+   "k": "l",
+   "ses": "Volkan",
+   "metin": "Hiç sormadınız ki.",
+   "ton": "say in a tired, gentle old voice",
+   "hiz": 1.0
+  },
+  {
+   "k": "m",
+   "ses": "Arda",
+   "metin": "Meğerse yaşlı fil, yavaş olduğu için değil, düşeni kaldırmak için arkada yürüyormuş.",
+   "ton": "say with emotion, revealing the truth, natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "n",
+   "ses": "Arda",
+   "metin": "Senin evinde de, sofraya en son oturan biri var.",
+   "ton": "say directly to a friend, warmly and sincerely",
+   "hiz": 1.04
+  },
+  {
+   "k": "o",
+   "ses": "Arda",
+   "metin": "O geride kalmadı. Sen düşersen diye, arkanda duruyor.",
+   "ton": "say gently, with deep sincere emotion, closing the story",
+   "hiz": 1.02
+  }
+ ]
+}

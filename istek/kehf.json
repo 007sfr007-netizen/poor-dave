@@ -1,0 +1,88 @@
+{
+ "satirlar": [
+  {
+   "k": "a",
+   "ses": "Arda",
+   "metin": "Bir grup genç, Allah'a inandıkları için şehirlerinden kaçmak zorunda kaldı.",
+   "ton": "say with tension, like opening a gripping story, lively natural pace",
+   "hiz": 1.07
+  },
+  {
+   "k": "b",
+   "ses": "Arda",
+   "metin": "Köpekleriyle birlikte bir mağaraya sığındılar ve dua ettiler:",
+   "ton": "say quietly with suspense, natural pace",
+   "hiz": 1.07
+  },
+  {
+   "k": "c",
+   "ses": "Arda",
+   "metin": "Rabbimiz! Bize katından bir rahmet ver.",
+   "ton": "say as a sincere, humble prayer",
+   "hiz": 1.0
+  },
+  {
+   "k": "d",
+   "ses": "Arda",
+   "metin": "Allah, onları derin bir uykuya daldırdı.",
+   "ton": "say softly with awe",
+   "hiz": 1.05
+  },
+  {
+   "k": "e",
+   "ses": "Arda",
+   "metin": "Köpekleri de, mağaranın girişinde uzanıp yattı.",
+   "ton": "say warmly and softly, natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "f",
+   "ses": "Arda",
+   "metin": "Uyandıklarında, yalnızca bir gün uyuduklarını sandılar.",
+   "ton": "say with curiosity, natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "g",
+   "ses": "Arda",
+   "metin": "Yiyecek almak için, içlerinden birini gümüş bir parayla şehre gönderdiler.",
+   "ton": "say in a lively storyteller voice, natural pace",
+   "hiz": 1.07
+  },
+  {
+   "k": "h",
+   "ses": "Arda",
+   "metin": "Rivayete göre satıcı, parayı görünce çok şaşırdı:",
+   "ton": "say with suspense, natural pace",
+   "hiz": 1.07
+  },
+  {
+   "k": "i",
+   "ses": "Volkan",
+   "metin": "Bu para çok eski! Yoksa sen, hazine mi buldun?",
+   "ton": "say astonished and suspicious, a market seller",
+   "hiz": 1.04
+  },
+  {
+   "k": "j",
+   "ses": "Arda",
+   "metin": "Oysa genç, şehirden daha dün çıktığını sanıyordu.",
+   "ton": "say quietly with mystery, natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "k",
+   "ses": "Arda",
+   "metin": "Meğerse bir gün değil, tam üç yüz dokuz yıl uyumuşlardı!",
+   "ton": "say with astonishment and awe, revealing the truth",
+   "hiz": 1.04
+  },
+  {
+   "k": "l",
+   "ses": "Arda",
+   "metin": "Onları yüzyıllar sonra uyandıran Allah, senin en karanlık gecene de bir sabah verir.",
+   "ton": "say warmly, with deep sincere emotion, closing the story",
+   "hiz": 1.02
+  }
+ ]
+}
