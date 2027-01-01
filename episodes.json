@@ -57,6 +57,22 @@
     "https://mdc.mo.gov/blogs/discover-nature-notes/no-taming-shrew"
    ],
    "video_id": "dUXpafeP-qs"
+  },
+  {
+   "number": 6,
+   "topic": "a whale swallows Dave",
+   "title": "A whale swallowed him. Poor Dave. 🐋",
+   "title_tr": "Onu bir balina yuttu. Zavallı Dave.",
+   "status": "scheduled",
+   "publish_at": "2027-01-01T19:00:00+03:00",
+   "sources": [
+    "https://www.nationalgeographic.com/animals/article/most-whales-cant-really-swallow-a-human-heres-why",
+    "https://www.discoverwildlife.com/animal-facts/marine-animals/was-this-man-swallowed-by-a-whale",
+    "https://www.smithsonianmag.com/smart-news/could-a-whale-accidentally-swallow-you-it-is-possible-26353362/",
+    "https://www.iflscience.com/whalefall-could-a-whale-really-swallow-a-human-heres-what-the-experts-have-to-say-about-if-this-hell-could-actually-happen-84981",
+    "https://www.mcgill.ca/oss/article/general-science/do-some-perfumes-actually-contain-whale-excrement",
+    "https://www.smithsonianmag.com/science-nature/brief-fascinating-history-ambergris-180978517/"
+   ]
   }
  ],
  "used_gags": [
@@ -75,7 +91,14 @@
   "ant carries a tiny crown past; the cat turns out to be king of the ants",
   "cat floats by on a dandelion seed",
   "ant lifts four popcorns next to superhero Dave",
-  "neighbor's giant eye in a magnifying glass over one tiny bite"
+  "neighbor's giant eye in a magnifying glass over one tiny bite",
+  "unicorn swim ring follows Dave everywhere",
+  "cat in a rowing boat with an empty perfume bottle, later sells Dave as perfume",
+  "cat in the whale's stomach with head lamp and air tank",
+  "Dave as a wax ball: 'Why am I a candle?!'",
+  "CENSORED bar over the whale's tail",
+  "neighbor sprays perfume and smells Dave",
+  "friendly glowing jellyfish goes out at 'total darkness'"
  ],
  "ideas": [
   "the Moon disappears",
@@ -87,6 +110,7 @@
  ],
  "learned": [
   "29 Dec: ep002 kept 58% (Dave falls into the hole within 3 s), ep001 47%; average view 29-31 of 46 s. Fast trouble works; shorter is better.",
-  "31 Dec: ep002 now keeps 70% and ep001 65%; ep004 (new style, 22 s) reached 1176 views in its first day, as many as the older ones in two or three days, but its retention was not in yet. A visible disaster in the first second and short episodes: keep both."
+  "31 Dec: ep002 now keeps 70% and ep001 65%; ep004 (new style, 22 s) reached 1176 views in its first day, as many as the older ones in two or three days, but its retention was not in yet. A visible disaster in the first second and short episodes: keep both.",
+  "1 Jan: ep003 keeps 73%, ep002 70%, ep001 65% (818-1205 views); ep004-005 have no numbers yet. Dave in physical trouble from the first frame keeps people watching, so ep006 opens inside a whale's mouth."
  ]
 }
