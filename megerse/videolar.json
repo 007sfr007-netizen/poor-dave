@@ -145,6 +145,36 @@
    "kaynak": "Yûsuf 8-20, 35, 42, 55, 58, 88-92",
    "youtube": "bK-2b77S_5M",
    "not": "13.13'te abone ol'suz hali çıktı (YouTube ZRUw3O-AhEU), sahibi elle silecek. 13.30'da abone ol'lu hali (videos/013b.mp4) yayınlandı. Ocak Metricool sayısı bu videoda 4 (2 YouTube + 2 TikTok)."
+  },
+  {
+   "no": 14,
+   "konu": "En arkada yürüyen yaşlı fil: düşeni kaldırmak için arkadaymış (hayvan hikâyesi, Inworld sesleri)",
+   "baslik": "Herkes bu file KIZIYORDU. Sebebini öğrenince sustular! 🐘",
+   "durum": "planlandı",
+   "yayin": "2027-01-02 13:00",
+   "yol": "metricool",
+   "tarih": "2027-01-01",
+   "tiktok": {
+    "yayin": "2027-01-02 13:00",
+    "yol": "metricool",
+    "durum": "planlandı"
+   }
+  },
+  {
+   "no": 15,
+   "konu": "Ashâb-ı Kehf: uyuyan gençler ve eski para (dini hikâye, Inworld sesleri)",
+   "baslik": "Bir gün uyuduk sandılar. Gerçeği eski bir para ortaya çıkardı! 😱",
+   "durum": "planlandı",
+   "yayin": "2027-01-02 19:00",
+   "yol": "metricool",
+   "tarih": "2027-01-01",
+   "kaynak": "Kehf 9-26; TDV İslâm Ansiklopedisi, Ashâb-ı Kehf (satıcı ve eski para: rivayet)",
+   "tiktok": {
+    "yayin": "2027-01-02 19:00",
+    "yol": "metricool",
+    "durum": "planlandı"
+   },
+   "not": "Ocak Metricool sayısı bu videoyla 8 (4 YouTube + 4 TikTok)."
   }
  ],
  "fikirler": [
@@ -163,7 +193,6 @@
   "Ahtapotun üç kalbi ve mavi kanı",
   "İstanbul'da kahvenin yasaklandığı günler (hafif anlat, padişah çizme)",
   "HİKÂYE: Sesi güzel diye kafese konan kuş; susunca kapısı açılır (hayvan, bugüne dönüş: yeteneğin yüzünden tutulduğun yer)",
-  "HİKÂYE: Sürünün hep en arkasında yürüyen yaşlı fil; herkes yavaş der, meğer düşenleri topluyormuş",
   "HİKÂYE: Kirpi sarılmak ister, herkes dikenine bakar; dikenlerin neden çıktığını yalnız biri sorar",
   "HİKÂYE: Kendi yuvasını hep erteleyen kunduz: herkese baraj yapar, sel gelince evsiz kalır",
   "HİKÂYE: Aynadaki aslana kızan aslan: gölde gördüğü düşman kendisi",
@@ -171,13 +200,17 @@
   "HİKÂYE: Hz. Yunus balığın karnında (Enbiyâ 87-88, Sâffât 139-148; peygamber çizilmez)",
   "HİKÂYE: Fil ordusu ve ebabil kuşları (Fîl suresi)",
   "HİKÂYE: İki bahçe sahibi, malıyla övünen adam (Kehf 32-44)",
-  "HİKÂYE: Ashâb-ı Kehf, uyuyan gençler ve eski para (Kehf 9-26)",
-  "HİKÂYE: Susuz köpeğe ayakkabısıyla su veren adam (Buhârî ve Müslim'den doğrula)"
+  "HİKÂYE: Susuz köpeğe ayakkabısıyla su veren adam (Buhârî ve Müslim'den doğrula)",
+  "HİKÂYE: Kışın yuvasını yaralı serçeye açan huysuz baykuş; baharda onu uyandıran tek ses o serçe (hayvan)",
+  "HİKÂYE: Kör atın boynuna çan takan yaşlı at; çanı neden hiç çıkarmadığı sonda anlaşılır (hayvan)",
+  "HİKÂYE: Hz. Eyyûb'un sabrı (Enbiyâ 83-84, Sâd 41-44; peygamber çizilmez)",
+  "HİKÂYE: Hz. Mûsâ'nın annesi ve nehre bırakılan sandık (Kasas 7-13; peygamber çizilmez)"
  ],
  "ogrenilenler": [
   "29 Aralık: Derinkuyu ve Esneme izleyenlerin %49 ve %43'ünü tuttu, ortalama 23/47 sn. Yavaş giriş ve uzunluk düzeltildi; m003 yeni tarzın ilki.",
   "30 Aralık: 005 ve 006 hazırlanırken Chrome kapalıydı, izlenme oranları okunamadı. Sonraki açık Chrome'da 003-006 karşılaştırılsın.",
   "31 Aralık: 010 ve 011 hazırlanırken Chrome yoktu, izlenme oranları okunamadı; ikisi de Metricool ile, YouTube'da müziksiz planlandı. Gece sahnesi için ışık haritası (hikaye010 dark()) iyi sonuç verdi.",
-  "31 Aralık, sahibinin tepkisi: 010 (62 sn) ve 011 (65 sn) çok uzun, konular beğenilmedi; Hz. Yusuf'un kuyusunu kendisi istedi (012, 39 sn)."
+  "31 Aralık, sahibinin tepkisi: 010 (62 sn) ve 011 (65 sn) çok uzun, konular beğenilmedi; Hz. Yusuf'un kuyusunu kendisi istedi (012, 39 sn).",
+  "1 Ocak: Chrome yoktu, izlenme süreleri okunamadı. TikTok (Metricool): 007 deve 321 izlenme, 14 beğeni; 008 örümcek 33 izlenme, 2 beğeni. Hayvanlı, herkesin kendinden bir şey bulduğu hikâye daha iyi gitti; 014 aynı yapıda."
  ]
 }
