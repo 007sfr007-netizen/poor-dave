@@ -1,0 +1,81 @@
+{
+ "satirlar": [
+  {
+   "k": "a",
+   "ses": "Arda",
+   "metin": "Babası, Hazreti Yusuf'u çok severdi.",
+   "ton": "say warmly, like beginning a beloved story, lively natural pace",
+   "hiz": 1.08
+  },
+  {
+   "k": "b",
+   "ses": "Arda",
+   "metin": "Kardeşleri onu kıskandı ve bir gün kuyuya attı.",
+   "ton": "say with growing tension, lively pace",
+   "hiz": 1.08
+  },
+  {
+   "k": "c",
+   "ses": "Arda",
+   "metin": "Oradan geçen bir kervan onu buldu, Mısır'a götürüp sattı.",
+   "ton": "say with sadness, lively natural pace",
+   "hiz": 1.08
+  },
+  {
+   "k": "d",
+   "ses": "Arda",
+   "metin": "Hazreti Yusuf yıllarca zorluk çekti, zindana bile düştü.",
+   "ton": "say with sorrow and compassion, natural pace",
+   "hiz": 1.08
+  },
+  {
+   "k": "e",
+   "ses": "Arda",
+   "metin": "Ama sonunda Mısır'ın hazineleri ona emanet edildi.",
+   "ton": "say with hope and awe, rising",
+   "hiz": 1.08
+  },
+  {
+   "k": "f",
+   "ses": "Arda",
+   "metin": "Sonra kıtlık başladı. Kardeşleri yiyecek istemek için Mısır'a geldi.",
+   "ton": "say with suspense, lively natural pace",
+   "hiz": 1.08
+  },
+  {
+   "k": "g",
+   "ses": "Arda",
+   "metin": "Karşılarındaki kişinin Yusuf olduğunu bilmiyorlardı.",
+   "ton": "say quietly with suspense, like sharing a secret",
+   "hiz": 1.08
+  },
+  {
+   "k": "h",
+   "ses": "Arda",
+   "metin": "Hazreti Yusuf kendini tanıttı. Kardeşleri çok utandı.",
+   "ton": "say with drama, then quieter with emotion",
+   "hiz": 1.08
+  },
+  {
+   "k": "i",
+   "ses": "Arda",
+   "metin": "İsterse onları cezalandırabilirdi. Ama şöyle dedi:",
+   "ton": "say quietly and respectfully",
+   "hiz": 1.08
+  },
+  {
+   "k": "j",
+   "ses": "Arda",
+   "metin": "Bugün size kınama yok. Allah sizi bağışlasın.",
+   "ton": "say calmly, with mercy and dignity",
+   "hiz": 1.08
+  },
+  {
+   "k": "k",
+   "ses": "Arda",
+   "metin": "En büyük güç, gücün yeterken affedebilmektir.",
+   "ton": "say warmly, with deep sincere emotion, closing the story",
+   "hiz": 1.08
+  }
+ ]
+}
