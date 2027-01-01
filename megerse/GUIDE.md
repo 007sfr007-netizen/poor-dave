@@ -42,6 +42,14 @@ Meğerse videoları artık yalnızca Inworld Türk sesleriyle seslendirilir; Edg
 - Beğenilen örnek: 007, kaynağı `megerse/hikaye007/`. Hayvanlı kısa fabl, insan huyunu yakalar, sonra bugüne döner. Müzik sahibinden gelmedikçe eklenmez.
 - Kısa bilgi videolarında da aynı sesler: satırların ilk alanı ses adı (`('Arda',q,q)`, örnek m005, m006). `istek/mNNN.json` içinde k = `sahne_satir`; ses gelince `python3 kit/ses_al.py <sesler>/ses/mNNN /tmp/megerse/ep1NN`, sonra stills ve render (`voice tr` ÇALIŞTIRMA, o eski sesleri üretir).
 
+### Anlatım sırası (1 Ocak 2027, sahibinin isteği, her videoda geçerli)
+Sahibi 012'yi (Hz. Yusuf, kuyu) bu yüzden beğenmedi: sonra olması gereken olay önce söylenmiş, cümleler devrik gelmiş. "Genelde böyle yapıyorsun" dedi.
+- Olayları oluş sırasıyla anlat: kim, ne oldu, neden, sonra ne oldu, nasıl bitti. Sonucu ilk cümlede söyleyip geriye dönme.
+- İlk cümle yine güçlü olsun, ama hikâyenin başından gelsin; kahramanı da tanıtsın.
+- Düz, kurallı cümle kur: yüklem sonda. Devrik ve yarım cümle yok.
+- Arada adım atlama (012'de Yusuf'un kuyudan sonra nasıl yükseldiği hiç anlatılmamıştı). "O", "onu" denince kimin kastedildiği belli olsun.
+- Seslendirmeden önce metni baştan sona oku: hikâyeyi hiç bilmeyen biri tek dinleyişte anlıyor mu? Anlamıyorsa yeniden yaz.
+
 ### Metricool kotası (31 Aralık 2026)
 007 saat 10.00'da "Quota exceeded ... Video Uploads per day" hatasıyla çıkmadı: bu, Metricool'un tüm kullanıcılarla ortak YouTube hakkı. 11.34'te yeniden gönderilince çıktı. Hak büyük ihtimalle Türkiye saatiyle 11.00'de sıfırlanıyor; Metricool ile 11.00'den önceye planlama, yayından sonra getScheduledPosts ile durumu kontrol et.
 
