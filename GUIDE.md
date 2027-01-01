@@ -7,7 +7,7 @@ YouTube Shorts series (channel "Poor Dave", @DaveHasBadLuck). Something impossib
 - One question that has a real answer. Check every number against two sources (web search) before writing. Round honestly, say "about" when it is.
 - It HAPPENS to Dave; it is not a lecture. Simple spoken English, sentences under 15 words, numbers written as words in the voice text.
 - Running gags, varied each time: the neighbor in his armchair blames Dave ("Was this you?!"); the cat is always one step ahead and always fine (plant a clue early, pay it off near the end).
-- Last scene: the joke lands, the narrator says "Poor Dave." and the label POOR DAVE pops up. The invitation to pick the next disaster goes into the description and the first comment, not into the video.
+- Last scene: the joke lands, the narrator says "Poor Dave." and the label POOR DAVE pops up. The invitation to pick the next disaster goes into the description and the first comment, not into the video. After it comes the subscribe ending (owner's wish, 1 Jan 2027, every new video): `python3 kit/abone.py <in.mp4> <out.mp4> en|tr` after the render and before kucult.sh, about 3 s on top of the 22-32 s. For tr pass the voice of the narrator as 4th argument (speak('N', ..., 'tr')), not Arda's. In this channel change its spoken line now and then to fit the episode.
 - Cartoon harm only: no blood, no death, no real people, brands, politics or tragedies. General audience, not made for kids.
 - Each episode needs its own story, places, new drawings and jokes. Do not reuse an old plot or copy other channels. Near-identical videos can cost the channel its monetization.
 - Turkish lines are natural Turkish, not word for word; metric units there. On-screen text must follow s.lang.

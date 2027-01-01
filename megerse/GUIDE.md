@@ -58,3 +58,8 @@ Sahibi 012'yi (Hz. Yusuf, kuyu) bu yüzden beğenmedi: sonra olması gereken ola
 - Kendi yaptığımız müzik yok (kullanıcı beğenmedi). İzinsiz telifli şarkı videonun içine gömülmez.
 - TikTok: müzik TikTok Studio'da kendi listesinden eklenir. Beğenilen örnek: "Nefes - Ney Enstrümantal" (Ney Defteri), -13 dB, giriş 1 sn, çıkış 3 sn.
 - YouTube: yalnız YouTube Ses Kitaplığı gibi kullanım izni olan parçalar. Uygun parça yoksa müziksiz yayınla ve kullanıcıya söyle.
+
+## Abone ol, takip et (1 Ocak 2027, sahibinin isteği: her yeni videoda)
+Her videonun en sonuna abone ve takip çağrısı gelir; hikâyenin son cümlesi bittikten sonra, yaklaşık 3 sn. Hazır araç, Arda'nın sesiyle:
+    python3 kit/abone.py <bitmiş.mp4> <yeni.mp4> tr      # sonra bash kit/kucult.sh <yeni.mp4>
+Ekrandaki düğmeler YouTube ve TikTok için ortaktır (ABONE OL, TAKİP ET). Ses kayıtlı (kit/ses/abone_tr.wav), Inworld dakikası harcamaz. Yorum isteme kuralı aynı: yorum isteği YOK.

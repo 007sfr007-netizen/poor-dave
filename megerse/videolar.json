@@ -133,12 +133,17 @@
    "no": 13,
    "konu": "Hz. Yusuf ve kardeşleri, olay sırasıyla (012'nin yeniden yapımı, Inworld sesi Arda)",
    "baslik": "Kardeşleri onu kuyuya attı. O ise onları AFFETTİ! 🤲",
-   "durum": "planlandı",
-   "yayin": "2027-01-01 19:00",
+   "durum": "yayında",
+   "yayin": "2027-01-01 13:13",
    "yol": "metricool",
-   "tiktok": {"yayin": "2027-01-01 19:00", "yol": "metricool", "durum": "planlandı"},
+   "tiktok": {
+    "yayin": "2027-01-01 13:13",
+    "yol": "metricool",
+    "durum": "yayında"
+   },
    "tarih": "2027-01-01",
-   "kaynak": "Yûsuf 8-20, 35, 42, 55, 58, 88-92"
+   "kaynak": "Yûsuf 8-20, 35, 42, 55, 58, 88-92",
+   "youtube": "ZRUw3O-AhEU"
   }
  ],
  "fikirler": [
