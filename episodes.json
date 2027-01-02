@@ -48,7 +48,7 @@
    "topic": "Dave shrinks to the size of an ant",
    "title": "He shrank to the size of an ant. Poor Dave. 🐜",
    "title_tr": "Karınca kadar küçüldü. Zavallı Dave.",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2026-12-31T19:00:00+03:00",
    "sources": [
     "https://magazine.uchicago.edu/9612/9612LaBarbera2.html",
@@ -63,7 +63,7 @@
    "topic": "a whale swallows Dave",
    "title": "A whale swallowed him. Poor Dave. 🐋",
    "title_tr": "Onu bir balina yuttu. Zavallı Dave.",
-   "status": "scheduled",
+   "status": "published",
    "publish_at": "2027-01-01T19:00:00+03:00",
    "sources": [
     "https://www.nationalgeographic.com/animals/article/most-whales-cant-really-swallow-a-human-heres-why",
@@ -74,6 +74,22 @@
     "https://www.smithsonianmag.com/science-nature/brief-fascinating-history-ambergris-180978517/"
    ],
    "video_id": "0j0BTYHixQ0"
+  },
+  {
+   "number": 7,
+   "topic": "Dave falls into a black hole",
+   "title": "He fell into a black hole. Poor Dave. 🍝",
+   "title_tr": "Bir kara deliğe düştü. Zavallı Dave.",
+   "status": "scheduled",
+   "publish_at": "2027-01-02T19:00:00+03:00",
+   "sources": [
+    "https://science.nasa.gov/universe/black-holes/what-happens-when-something-gets-too-close-to-a-black-hole/",
+    "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+    "https://www.astronomy.com/science/ask-astro-why-are-small-black-holes-more-dangerous-than-big-ones/",
+    "https://www.astronomy.com/science/ask-astro-can-an-observer-ever-see-something-fall-into-a-black-hole/",
+    "https://www.pbs.org/wgbh/nova/article/supermassive-black-hole-powehi-accretion-disc-singularity",
+    "https://www.desy.de/user/projects/Physics/Relativity/BlackHoles/fall_in.html"
+   ]
   }
  ],
  "used_gags": [
@@ -99,7 +115,14 @@
   "Dave as a wax ball: 'Why am I a candle?!'",
   "CENSORED bar over the whale's tail",
   "neighbor sprays perfume and smells Dave",
-  "friendly glowing jellyfish goes out at 'total darkness'"
+  "friendly glowing jellyfish goes out at 'total darkness'",
+  "cat as a chef flies through space in a cooking pot, fork ready",
+  "stretched Dave dunks a basketball",
+  "cat twirls noodle Dave on a fork, grates cheese on him: 'I'm not dinner!'",
+  "hungry small black hole, gentle sleepy giant one",
+  "Dave crosses the edge on an air mattress with a drink",
+  "his own flashlight beam bends back into his face",
+  "Dave frozen and red in the sky: 'You're blocking my view!'"
  ],
  "ideas": [
   "the Moon disappears",
@@ -112,6 +135,7 @@
  "learned": [
   "29 Dec: ep002 kept 58% (Dave falls into the hole within 3 s), ep001 47%; average view 29-31 of 46 s. Fast trouble works; shorter is better.",
   "31 Dec: ep002 now keeps 70% and ep001 65%; ep004 (new style, 22 s) reached 1176 views in its first day, as many as the older ones in two or three days, but its retention was not in yet. A visible disaster in the first second and short episodes: keep both.",
-  "1 Jan: ep003 keeps 73%, ep002 70%, ep001 65% (818-1205 views); ep004-005 have no numbers yet. Dave in physical trouble from the first frame keeps people watching, so ep006 opens inside a whale's mouth."
+  "1 Jan: ep003 keeps 73%, ep002 70%, ep001 65% (818-1205 views); ep004-005 have no numbers yet. Dave in physical trouble from the first frame keeps people watching, so ep006 opens inside a whale's mouth.",
+  "2 Jan: ep004 (new style, 23 s) keeps 79%, the best so far (ep003 71%, ep002 70%, ep001 64%); ep005-006 have no retention yet, ep006 got 1060 views in its first evening. Short and new style wins: one clear disaster, cut every 1-2 s, about 30 s at most."
  ]
 }
