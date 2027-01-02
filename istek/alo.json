@@ -1,0 +1,95 @@
+{
+ "satirlar": [
+  {
+   "k": "a",
+   "ses": "Arda",
+   "metin": "Telefonu açınca hepimiz alo diyoruz. Bunun için bir aşk hikâyesi anlatılır.",
+   "ton": "say intriguingly, like opening a gripping story, lively natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "b",
+   "ses": "Arda",
+   "metin": "Güya Graham Bell'in sevgilisinin adı, Alessandra Lolita Oswaldo'ymuş. Alo da onun baş harfleriymiş.",
+   "ton": "say romantically but with a hint of doubt, lively natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "c",
+   "ses": "Arda",
+   "metin": "Ama bu hikâye uydurma. Bell, telefonu icat ettiği yıl Mabel ile nişanlıydı.",
+   "ton": "say firmly, debunking, lively natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "d",
+   "ses": "Arda",
+   "metin": "Telefon yepyeniydi ve karşıdakine nasıl seslenileceğini kimse bilmiyordu.",
+   "ton": "say in an engaging storyteller voice, lively natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "e",
+   "ses": "Arda",
+   "metin": "Bell, denizcilerin selamını önerdi.",
+   "ton": "say with amusement, lively natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "f",
+   "ses": "Volkan",
+   "metin": "Ahoy! Ahoy!",
+   "ton": "shout cheerfully like a sailor calling another ship",
+   "hiz": 1.06
+  },
+  {
+   "k": "g",
+   "ses": "Arda",
+   "metin": "Rakibi Edison ise bir mektup yazdı. Hello diye bağırmanın yeteceğini söyledi.",
+   "ton": "say with rising tension, lively natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "h",
+   "ses": "Elif",
+   "metin": "Hello! Hello!",
+   "ton": "call out brightly like an early telephone operator",
+   "hiz": 1.06
+  },
+  {
+   "k": "i",
+   "ses": "Arda",
+   "metin": "Telefon rehberleri de bu sözü önerdi ve Edison kazandı.",
+   "ton": "say decisively, lively natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "j",
+   "ses": "Arda",
+   "metin": "Hello, Fransızcaya allo diye geçti. Bize de oradan, alo olarak geldi.",
+   "ton": "say clearly with curiosity, lively natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "k",
+   "ses": "Arda",
+   "metin": "Meğerse alo, Bell'in sevgilisinden değil, rakibinden gelmiş.",
+   "ton": "say with amazement, revealing the surprise, natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "l",
+   "ses": "Arda",
+   "metin": "Bell kazansaydı, bugün telefonu böyle açacaktık:",
+   "ton": "say playfully, building up to a joke",
+   "hiz": 1.06
+  },
+  {
+   "k": "m",
+   "ses": "Zeynep",
+   "metin": "Ahoy anneanne!",
+   "ton": "say very cheerfully, a small child answering the phone",
+   "hiz": 1.06
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "satirlar": [
+  {
+   "k": "a",
+   "ses": "Arda",
+   "metin": "Market arabası icat edilmeden önce, sepet ağırlaşınca alışveriş biterdi.",
+   "ton": "say intriguingly, like opening a gripping story, lively natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "b",
+   "ses": "Arda",
+   "metin": "Bin dokuz yüz otuz altıda, Amerikalı marketçi Goldman bunu dert etti.",
+   "ton": "say in an engaging storyteller voice, lively natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "c",
+   "ses": "Arda",
+   "metin": "Bir gün katlanan bir sandalyeye baktı. Altına tekerlek, üstüne sepet taktırdı.",
+   "ton": "say with growing excitement, lively natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "d",
+   "ses": "Arda",
+   "metin": "Yeni arabaları markete dizdi. Ama kimse onlara elini bile sürmedi.",
+   "ton": "start proud, then turn disappointed, natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "e",
+   "ses": "Aylin",
+   "metin": "Yıllarca bebek arabası ittim, yeter artık!",
+   "ton": "say annoyed and fed up, lively",
+   "hiz": 1.06
+  },
+  {
+   "k": "f",
+   "ses": "Volkan",
+   "metin": "Benim kollarım güçlü, arabaya ihtiyacım yok!",
+   "ton": "say gruffly and proudly, like a stubborn strong man",
+   "hiz": 1.06
+  },
+  {
+   "k": "g",
+   "ses": "Arda",
+   "metin": "Goldman vazgeçmedi. Para verip birkaç manken tuttu.",
+   "ton": "say slyly, like revealing a clever plan, lively natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "h",
+   "ses": "Arda",
+   "metin": "Mankenler müşteri gibi davrandı ve arabalarla alışveriş yaptı.",
+   "ton": "say with a playful secretive smile, lively natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "i",
+   "ses": "Elif",
+   "metin": "Aa, herkes kullanıyor. Ben de alayım!",
+   "ton": "say surprised and curious, cheerful",
+   "hiz": 1.06
+  },
+  {
+   "k": "j",
+   "ses": "Arda",
+   "metin": "Gerçek müşteriler onları görünce, arabaları itmeye başladı.",
+   "ton": "say with satisfaction, lively natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "k",
+   "ses": "Arda",
+   "metin": "Meğerse market arabasını insanlara sevdiren, müşteri rolü yapan mankenlermiş.",
+   "ton": "say with amazement, revealing the surprise, natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "l",
+   "ses": "Arda",
+   "metin": "Arabayı iterken aklına gelsin: Bu alışkanlık, küçük bir oyunla başladı.",
+   "ton": "say warmly with a smile, closing the story",
+   "hiz": 1.06
+  }
+ ]
+}
