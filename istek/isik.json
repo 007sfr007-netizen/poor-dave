@@ -1,0 +1,88 @@
+{
+ "satirlar": [
+  {
+   "k": "a",
+   "ses": "Arda",
+   "metin": "Yüz elli yıl önce, makinistler için yeşil ışık geç demek değildi.",
+   "ton": "say intriguingly, like opening a gripping story, lively natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "b",
+   "ses": "Arda",
+   "metin": "Kırmızı dur, yeşil dikkat demekti. Geç işareti ise beyaz ışıktı.",
+   "ton": "say clearly and lively, explaining something surprising",
+   "hiz": 1.06
+  },
+  {
+   "k": "c",
+   "ses": "Arda",
+   "metin": "Ama kırmızı camın arkasında sıradan bir lamba yanıyordu. Cam kırılınca, geriye beyaz ışık kalıyordu.",
+   "ton": "say with growing tension, natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "d",
+   "ses": "Volkan",
+   "metin": "Işık beyaz. Yol açık, devam!",
+   "ton": "say confidently, a rough train driver shouting over the engine",
+   "hiz": 1.03
+  },
+  {
+   "k": "e",
+   "ses": "Arda",
+   "metin": "Yani dur diyen lamba, bir anda geç demeye başlıyordu.",
+   "ton": "say gravely, with suspense, natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "f",
+   "ses": "Arda",
+   "metin": "Üstelik her beyaz ışık birbirine benziyordu. Bin sekiz yüz doksan sekizde, Amerika'da bir makinist, geçitte asılı duran feneri geç işareti sandı.",
+   "ton": "say with growing tension, lively storyteller pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "g",
+   "ses": "Volkan",
+   "metin": "Eyvah! Bu sıradan bir fenermiş!",
+   "ton": "shout in panic, a rough train driver realizing a terrible mistake",
+   "hiz": 1.03
+  },
+  {
+   "k": "h",
+   "ses": "Arda",
+   "metin": "Tren zamanında duramadı ve kaza oldu.",
+   "ton": "say seriously and quietly, natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "i",
+   "ses": "Arda",
+   "metin": "Sonunda demiryolları beyaz ışıktan vazgeçti. Geç görevi yeşile verildi, dikkat için de sarı seçildi.",
+   "ton": "say with relief, a solution is found, natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "j",
+   "ses": "Arda",
+   "metin": "Sokaklardaki trafik ışıkları da bu renkleri trenlerden aldı.",
+   "ton": "say warmly with wonder, natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "k",
+   "ses": "Arda",
+   "metin": "Meğerse yeşil, beyaz ışık insanları yanılttığı için geç rengi olmuş.",
+   "ton": "say with amazement, revealing the truth, natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "l",
+   "ses": "Arda",
+   "metin": "Yeşil yandığında aklına gelsin: O ışık, bir zamanlar sana dikkat et diyordu.",
+   "ton": "say directly to a friend, warmly, with a small smile in the voice",
+   "hiz": 1.06
+  }
+ ]
+}
