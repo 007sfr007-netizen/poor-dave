@@ -1,0 +1,67 @@
+{
+ "satirlar": [
+  {
+   "k": "a",
+   "ses": "Arda",
+   "metin": "Nükleer bomba patlarsa herkes arabaya atlayıp kaçmak ister.",
+   "ton": "say gravely and intriguingly, like opening a gripping story, lively natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "b",
+   "ses": "Arda",
+   "metin": "Meğerse bu, yapılabilecek en büyük hatalardan biriymiş.",
+   "ton": "say with surprise, revealing a secret, lively natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "c",
+   "ses": "Arda",
+   "metin": "Patlamadan sonra gökyüzünden radyoaktif toz yağar. Bu toz yere inene kadar önünüzde en az on dakika vardır.",
+   "ton": "say seriously with rising tension, lively natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "d",
+   "ses": "Arda",
+   "metin": "Bu sürede en yakın binaya girin. Beton ya da tuğla bina sizi daha iyi korur. Bodruma inin ya da binanın ortasında durun.",
+   "ton": "say firmly and clearly, calm instructions, lively natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "e",
+   "ses": "Arda",
+   "metin": "Dışarıda toza yakalandıysanız üstünüzdeki kıyafeti yavaşça çıkarın. Tozun yüzde doksana kadarı onunla birlikte gider.",
+   "ton": "say calmly and helpfully, second sentence with surprise, lively natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "f",
+   "ses": "Arda",
+   "metin": "Sonra sabunla yıkanın, saçınıza şampuan sürün. Ama saç kremi sakın sürmeyin.",
+   "ton": "say clearly, then warn strongly in the second sentence, lively natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "g",
+   "ses": "Arda",
+   "metin": "Meğerse krem, radyoaktif tozu saça yapıştırırmış.",
+   "ton": "say with amazement, revealing the surprise, natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "h",
+   "ses": "Arda",
+   "metin": "Yetkililer başka bir şey söylemedikçe ilk yirmi dört saat dışarı çıkmayın. Radyasyon en hızlı bu sürede düşer.",
+   "ton": "say firmly, then reassuringly, lively natural pace",
+   "hiz": 1.06
+  },
+  {
+   "k": "i",
+   "ses": "Arda",
+   "metin": "Yani hayatınızı kaçmak değil, içeride beklemek kurtarır.",
+   "ton": "say warmly and decisively, a memorable conclusion, natural pace",
+   "hiz": 1.06
+  }
+ ]
+}
