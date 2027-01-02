@@ -150,21 +150,22 @@
    "no": 14,
    "konu": "En arkada yürüyen yaşlı fil: düşeni kaldırmak için arkadaymış (hayvan hikâyesi, Inworld sesleri)",
    "baslik": "Herkes bu file KIZIYORDU. Sebebini öğrenince sustular! 🐘",
-   "durum": "planlandı",
+   "durum": "yayında",
    "yayin": "2027-01-02 13:00",
    "yol": "metricool",
    "tarih": "2027-01-01",
    "tiktok": {
     "yayin": "2027-01-02 13:00",
     "yol": "metricool",
-    "durum": "planlandı"
-   }
+    "durum": "yayında"
+   },
+   "youtube": "SejQXxCi53A"
   },
   {
    "no": 15,
    "konu": "Ashâb-ı Kehf: uyuyan gençler ve eski para (dini hikâye, Inworld sesleri)",
    "baslik": "Bir gün uyuduk sandılar. Gerçeği eski bir para ortaya çıkardı! 😱",
-   "durum": "planlandı",
+   "durum": "yayında",
    "yayin": "2027-01-02 19:00",
    "yol": "metricool",
    "tarih": "2027-01-01",
@@ -172,9 +173,10 @@
    "tiktok": {
     "yayin": "2027-01-02 19:00",
     "yol": "metricool",
-    "durum": "planlandı"
+    "durum": "yayında"
    },
-   "not": "Ocak Metricool sayısı bu videoyla 8 (4 YouTube + 4 TikTok)."
+   "not": "Ocak Metricool sayısı bu videoyla 8 (4 YouTube + 4 TikTok).",
+   "youtube": "LpKwiOethBU"
   },
   {
    "no": 16,
@@ -183,6 +185,21 @@
    "durum": "örnek, sahibinin onayı bekleniyor; onaysız yayınlama, konuyu tekrarlama",
    "tarih": "2027-01-02",
    "kaynak": "A Century of Signal Glass Developments (1949); Popular Science Monthly, Mart 1908; Wikipedia: Abbots Ripton rail accident"
+  },
+  {
+   "no": 17,
+   "konu": "Market arabasını insanlara mankenler sevdirdi: Goldman, 1936-1937 (herkesin bildiği şeyin ardındaki gerçek, Inworld sesleri)",
+   "baslik": "Market arabasına ilk başta KİMSE dokunmadı! 🛒",
+   "durum": "hazır",
+   "yayin": "2027-01-03 13:00",
+   "yol": "metricool",
+   "tarih": "2027-01-02",
+   "kaynak": "Smithsonian Magazine; History.com; 99% Invisible; The Society Pages (Goldman'ın 1977 röportajı)",
+   "tiktok": {
+    "yayin": "2027-01-03 13:00",
+    "yol": "metricool",
+    "durum": "hazır"
+   }
   }
  ],
  "fikirler": [
